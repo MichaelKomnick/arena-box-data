@@ -1,0 +1,59 @@
+name: Daily catalog
+
+on:
+  schedule:
+    - cron: '30 20 * * *' # 20:30 UTC, after tcgcsv's ~20:00 UTC daily update
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rebuild even if tcgcsv hasn't updated
+        type: boolean
+        default: false
+
+concurrency:
+  group: daily-catalog
+  cancel-in-progress: false
+
+permissions:
+  contents: write # commit the day's data, which also keeps a price history
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build catalog from tcgcsv
+        run: node src/build.mjs ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit changed data
+        id: commit
+        run: |
+          git add public
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: tcgcsv $(jq -r .sourceUpdatedAt public/v1/manifest.json)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Skipped until the Cloudflare secrets are added in the repo settings.
+      - name: Deploy to Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=arena-box-data --branch=main
