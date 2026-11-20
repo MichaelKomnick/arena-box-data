@@ -1,0 +1,10 @@
+# Cloudflare Pages response headers.
+# The manifest changes daily and is tiny: short cache so apps see updates quickly.
+# Set and price files are named by content in the manifest (hash), so they can cache longer.
+/v1/manifest.json
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+
+/v1/*
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *

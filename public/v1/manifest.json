@@ -1,0 +1,744 @@
+{
+  "format": 1,
+  "game": "union-arena",
+  "source": "tcgcsv.com (TCGplayer data)",
+  "sourceUpdatedAt": "2026-11-20T20:06:21+0000",
+  "generatedAt": "2026-11-20T22:19:39.026Z",
+  "cardCount": 7206,
+  "sets": [
+    {
+      "id": "24787",
+      "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3",
+      "abbreviation": "UEX08BT",
+      "releaseDate": "2026-11-13T00:00:00",
+      "cardCount": 125,
+      "file": "sets/24787.json",
+      "hash": "247673947a05"
+    },
+    {
+      "id": "24786",
+      "name": "UE10DC: Bleach: Thousand Year Blood War Advanced Deck",
+      "abbreviation": "UE10DC",
+      "releaseDate": "2026-11-06T00:00:00",
+      "cardCount": 40,
+      "file": "sets/24786.json",
+      "hash": "589005893189"
+    },
+    {
+      "id": "24942",
+      "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3 Release Event Cards",
+      "abbreviation": "UEX08BT_RE",
+      "releaseDate": "2026-11-06T00:00:00",
+      "cardCount": 18,
+      "file": "sets/24942.json",
+      "hash": "2c1480864183"
+    },
+    {
+      "id": "24743",
+      "name": "UP01BT: GODDESS OF VICTORY: NIKKE Precious Booster",
+      "abbreviation": "UP01BT",
+      "releaseDate": "2026-10-23T00:00:00",
+      "cardCount": 88,
+      "file": "sets/24743.json",
+      "hash": "90d5c2a4be5a"
+    },
+    {
+      "id": "24718",
+      "name": "UE24BT: Re:ZERO -Starting Life in Another World-",
+      "abbreviation": "UE24BT",
+      "releaseDate": "2026-09-18T00:00:00",
+      "cardCount": 146,
+      "file": "sets/24718.json",
+      "hash": "36a930c5daa1"
+    },
+    {
+      "id": "24717",
+      "name": "UE24ST: Re:ZERO -Starting Life in Another World- Starter Deck",
+      "abbreviation": "UE24ST",
+      "releaseDate": "2026-09-18T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24717.json",
+      "hash": "eb4e26b3210b"
+    },
+    {
+      "id": "24719",
+      "name": "UEX07BT: Attack on Titan Vol. 2",
+      "abbreviation": "UEX07BT",
+      "releaseDate": "2026-09-18T00:00:00",
+      "cardCount": 114,
+      "file": "sets/24719.json",
+      "hash": "c3136acf10fb"
+    },
+    {
+      "id": "24873",
+      "name": "UE24BT: Re:ZERO -Starting Life in Another World- Release Event Cards",
+      "abbreviation": "UE24BT_RE",
+      "releaseDate": "2026-09-10T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24873.json",
+      "hash": "23ad60f1c7dd"
+    },
+    {
+      "id": "24687",
+      "name": "UE23BT: Inuyasha",
+      "abbreviation": "UE23BT",
+      "releaseDate": "2026-08-14T00:00:00",
+      "cardCount": 128,
+      "file": "sets/24687.json",
+      "hash": "9aadcda25dbb"
+    },
+    {
+      "id": "24816",
+      "name": "UE23BT: Inuyasha Release Event Cards",
+      "abbreviation": "UE23BT_RE",
+      "releaseDate": "2026-08-14T00:00:00",
+      "cardCount": 58,
+      "file": "sets/24816.json",
+      "hash": "43bb77e073da"
+    },
+    {
+      "id": "24642",
+      "name": "UE22BT: CHAINSAW MAN",
+      "abbreviation": "UE22BT",
+      "releaseDate": "2026-07-31T00:00:00",
+      "cardCount": 130,
+      "file": "sets/24642.json",
+      "hash": "9d5895229fa3"
+    },
+    {
+      "id": "24778",
+      "name": "UE22BT: CHAINSAW MAN Release Event Cards",
+      "abbreviation": "UE22BT_RE",
+      "releaseDate": "2026-07-24T00:00:00",
+      "cardCount": 60,
+      "file": "sets/24778.json",
+      "hash": "b08655f366d9"
+    },
+    {
+      "id": "24709",
+      "name": "UE21BT: The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
+      "abbreviation": "UE21BT",
+      "releaseDate": "2026-07-10T00:00:00",
+      "cardCount": 138,
+      "file": "sets/24709.json",
+      "hash": "517e95667fad"
+    },
+    {
+      "id": "24543",
+      "name": "UE20BT: That Time I Got Reincarnated as a Slime",
+      "abbreviation": "UE20BT",
+      "releaseDate": "2026-06-26T00:00:00",
+      "cardCount": 267,
+      "file": "sets/24543.json",
+      "hash": "7fac6484a199"
+    },
+    {
+      "id": "24735",
+      "name": "UE20BT: That Time I Got Reincarnated as a Slime Release Event Cards",
+      "abbreviation": "UE20BT_RE",
+      "releaseDate": "2026-06-19T00:00:00",
+      "cardCount": 63,
+      "file": "sets/24735.json",
+      "hash": "d08555fe22b4"
+    },
+    {
+      "id": "24544",
+      "name": "UE19BT: SAKAMOTO DAYS",
+      "abbreviation": "UE19BT",
+      "releaseDate": "2026-05-29T00:00:00",
+      "cardCount": 119,
+      "file": "sets/24544.json",
+      "hash": "9f102e28ef60"
+    },
+    {
+      "id": "24712",
+      "name": "UE19BT: SAKAMOTO DAYS Release Event Cards",
+      "abbreviation": "UE19BT_RE",
+      "releaseDate": "2026-05-22T00:00:00",
+      "cardCount": 60,
+      "file": "sets/24712.json",
+      "hash": "0ade5047d419"
+    },
+    {
+      "id": "24512",
+      "name": "UE18BT: Tokyo Ghoul",
+      "abbreviation": "UE18BT",
+      "releaseDate": "2026-04-24T00:00:00",
+      "cardCount": 152,
+      "file": "sets/24512.json",
+      "hash": "45f14e0f7737"
+    },
+    {
+      "id": "24513",
+      "name": "UE18ST: Tokyo Ghoul Starter Deck",
+      "abbreviation": "UE18ST",
+      "releaseDate": "2026-04-24T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24513.json",
+      "hash": "2bc11f8819cd"
+    },
+    {
+      "id": "24673",
+      "name": "UE18BT: Tokyo Ghoul Release Event Cards",
+      "abbreviation": "UE18BT_RE",
+      "releaseDate": "2026-04-17T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24673.json",
+      "hash": "7ce4fb3c86b9"
+    },
+    {
+      "id": "24511",
+      "name": "UE17BT: SOLO LEVELING",
+      "abbreviation": "UE17BT",
+      "releaseDate": "2026-03-20T00:00:00",
+      "cardCount": 123,
+      "file": "sets/24511.json",
+      "hash": "6a18ffa04f3a"
+    },
+    {
+      "id": "24624",
+      "name": "UE17BT: SOLO LEVELING Release Event Cards",
+      "abbreviation": "UE17BT_RE",
+      "releaseDate": "2026-03-20T00:00:00",
+      "cardCount": 64,
+      "file": "sets/24624.json",
+      "hash": "e83fe90aa745"
+    },
+    {
+      "id": "24510",
+      "name": "UE16BT: KAGURABACHI",
+      "abbreviation": "UE16BT",
+      "releaseDate": "2026-02-27T00:00:00",
+      "cardCount": 130,
+      "file": "sets/24510.json",
+      "hash": "74ce9387a149"
+    },
+    {
+      "id": "24606",
+      "name": "UE16BT: KAGURABACHI Release Event Cards",
+      "abbreviation": "UE16BT_RE",
+      "releaseDate": "2026-02-27T00:00:00",
+      "cardCount": 62,
+      "file": "sets/24606.json",
+      "hash": "9199fdc80a14"
+    },
+    {
+      "id": "24507",
+      "name": "UE15BT: Evangelion: New Theatrical Edition",
+      "abbreviation": "UE15BT",
+      "releaseDate": "2026-01-30T00:00:00",
+      "cardCount": 138,
+      "file": "sets/24507.json",
+      "hash": "4cb5a6f2670e"
+    },
+    {
+      "id": "24508",
+      "name": "UE15ST: Evangelion: New Theatrical Edition Starter Deck",
+      "abbreviation": "UE15ST",
+      "releaseDate": "2026-01-30T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24508.json",
+      "hash": "6c0cd1b5f325"
+    },
+    {
+      "id": "24509",
+      "name": "UEX06BT: Sword Art Online Vol.2",
+      "abbreviation": "UEX06BT",
+      "releaseDate": "2026-01-30T00:00:00",
+      "cardCount": 116,
+      "file": "sets/24509.json",
+      "hash": "cfcd0249c9df"
+    },
+    {
+      "id": "24563",
+      "name": "UE15BT: Evangelion: New Theatrical Edition Release Event Cards",
+      "abbreviation": "UE15BT_RE",
+      "releaseDate": "2026-01-23T00:00:00",
+      "cardCount": 70,
+      "file": "sets/24563.json",
+      "hash": "c2169fc0e100"
+    },
+    {
+      "id": "24564",
+      "name": "UEX06BT: Sword Art Online Vol.2 Release Event Cards",
+      "abbreviation": "UEX06BT_RE",
+      "releaseDate": "2026-01-23T00:00:00",
+      "cardCount": 55,
+      "file": "sets/24564.json",
+      "hash": "027088244c97"
+    },
+    {
+      "id": "24329",
+      "name": "UEX05BT: Demon Slayer: Kimetsu no Yaiba Vol.2",
+      "abbreviation": "UEX05BT",
+      "releaseDate": "2025-12-12T00:00:00",
+      "cardCount": 113,
+      "file": "sets/24329.json",
+      "hash": "63bdeded9a5d"
+    },
+    {
+      "id": "24548",
+      "name": "UEX05BT: Demon Slayer: Kimetsu no Yaiba Vol.2 Release Event Cards",
+      "abbreviation": "UEX05BT_RE",
+      "releaseDate": "2025-12-05T00:00:00",
+      "cardCount": 55,
+      "file": "sets/24548.json",
+      "hash": "bf6c240f6be3"
+    },
+    {
+      "id": "24328",
+      "name": "UE14BT: GODDESS OF VICTORY: NIKKE",
+      "abbreviation": "UE14BT",
+      "releaseDate": "2025-11-28T00:00:00",
+      "cardCount": 178,
+      "file": "sets/24328.json",
+      "hash": "fd78cfde5e98"
+    },
+    {
+      "id": "24534",
+      "name": "UE14BT: GODDESS OF VICTORY: NIKKE Release Event Cards",
+      "abbreviation": "UE14BT_RE",
+      "releaseDate": "2025-11-21T00:00:00",
+      "cardCount": 77,
+      "file": "sets/24534.json",
+      "hash": "4fd500646f7c"
+    },
+    {
+      "id": "24316",
+      "name": "UE01NC: New Card Selection: BLEACH: Thousand-Year Blood War",
+      "abbreviation": "UE01NC",
+      "releaseDate": "2025-10-31T00:00:00",
+      "cardCount": 12,
+      "file": "sets/24316.json",
+      "hash": "5d282199f326"
+    },
+    {
+      "id": "24261",
+      "name": "UE12BT: Kaiju No. 8",
+      "abbreviation": "UE12BT",
+      "releaseDate": "2025-10-31T00:00:00",
+      "cardCount": 120,
+      "file": "sets/24261.json",
+      "hash": "abe3f5eb6c17"
+    },
+    {
+      "id": "24262",
+      "name": "UE13BT: Yu Yu Hakusho: Ghost Files",
+      "abbreviation": "UE13BT",
+      "releaseDate": "2025-10-31T00:00:00",
+      "cardCount": 172,
+      "file": "sets/24262.json",
+      "hash": "f6b9d27114f3"
+    },
+    {
+      "id": "24466",
+      "name": "UE12BT: Kaiju No. 8 Release Event Cards",
+      "abbreviation": "UE12BT_RE",
+      "releaseDate": "2025-10-24T00:00:00",
+      "cardCount": 60,
+      "file": "sets/24466.json",
+      "hash": "876a5f624e56"
+    },
+    {
+      "id": "24467",
+      "name": "UE13BT: Yu Yu Hakusho: Ghost Files Release Event Cards",
+      "abbreviation": "UE13BT_RE",
+      "releaseDate": "2025-10-24T00:00:00",
+      "cardCount": 77,
+      "file": "sets/24467.json",
+      "hash": "91177686903b"
+    },
+    {
+      "id": "24255",
+      "name": "UE11BT: Rurouni Kenshin",
+      "abbreviation": "UE11BT",
+      "releaseDate": "2025-09-26T00:00:00",
+      "cardCount": 140,
+      "file": "sets/24255.json",
+      "hash": "979195f24364"
+    },
+    {
+      "id": "24256",
+      "name": "UE11ST: Rurouni Kenshin Starter Deck",
+      "abbreviation": "UE11ST",
+      "releaseDate": "2025-09-26T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24256.json",
+      "hash": "e1c86dbdcdf1"
+    },
+    {
+      "id": "24254",
+      "name": "UEX04BT: HUNTER X HUNTER Vol.2",
+      "abbreviation": "UEX04BT",
+      "releaseDate": "2025-09-26T00:00:00",
+      "cardCount": 105,
+      "file": "sets/24254.json",
+      "hash": "5522956e8110"
+    },
+    {
+      "id": "24454",
+      "name": "UE11BT: Rurouni Kenshin Release Event Cards",
+      "abbreviation": "UE11BT_RE",
+      "releaseDate": "2025-09-19T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24454.json",
+      "hash": "37c23dca7bbc"
+    },
+    {
+      "id": "24434",
+      "name": "UEX04BT: HUNTER X HUNTER Vol.2 Release Event Cards",
+      "abbreviation": "UEX04BT_RE",
+      "releaseDate": "2025-09-19T00:00:00",
+      "cardCount": 55,
+      "file": "sets/24434.json",
+      "hash": "7f2c9a358ec5"
+    },
+    {
+      "id": "24237",
+      "name": "UE10BT: Attack on Titan",
+      "abbreviation": "UE10BT",
+      "releaseDate": "2025-08-29T00:00:00",
+      "cardCount": 141,
+      "file": "sets/24237.json",
+      "hash": "3510cf999911"
+    },
+    {
+      "id": "24238",
+      "name": "UE10ST: Attack on Titan Starter Deck",
+      "abbreviation": "UE10ST",
+      "releaseDate": "2025-08-29T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24238.json",
+      "hash": "3cedb78693c8"
+    },
+    {
+      "id": "24393",
+      "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2",
+      "abbreviation": "UEX03BT",
+      "releaseDate": "2025-08-29T00:00:00",
+      "cardCount": 103,
+      "file": "sets/24393.json",
+      "hash": "97ff4bd1ab67"
+    },
+    {
+      "id": "24394",
+      "name": "UE10BT: Attack on Titan Release Event Cards",
+      "abbreviation": "UE10BT_RE",
+      "releaseDate": "2025-08-22T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24394.json",
+      "hash": "bff48b43a9bb"
+    },
+    {
+      "id": "24395",
+      "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2 Release Event Cards",
+      "abbreviation": "UEX03BT_RE",
+      "releaseDate": "2025-08-22T00:00:00",
+      "cardCount": 55,
+      "file": "sets/24395.json",
+      "hash": "c7f9e23ad0f3"
+    },
+    {
+      "id": "24065",
+      "name": "UE09BT: FULLMETAL ALCHEMIST",
+      "abbreviation": "UE09BT",
+      "releaseDate": "2025-07-25T00:00:00",
+      "cardCount": 143,
+      "file": "sets/24065.json",
+      "hash": "507d08e50140"
+    },
+    {
+      "id": "24381",
+      "name": "UE09BT: FULLMETAL ALCHEMIST Release Event Cards",
+      "abbreviation": "UE09BT_RE",
+      "releaseDate": "2025-07-18T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24381.json",
+      "hash": "0d604ba86f8e"
+    },
+    {
+      "id": "24064",
+      "name": "UE09ST: FULLMETAL ALCHEMIST Starter Deck",
+      "abbreviation": "UE09ST",
+      "releaseDate": "2025-07-18T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24064.json",
+      "hash": "2452547ee9df"
+    },
+    {
+      "id": "24020",
+      "name": "UEX02BT: Jujutsu Kaisen Vol.2",
+      "abbreviation": "UEX02BT",
+      "releaseDate": "2025-06-27T00:00:00",
+      "cardCount": 126,
+      "file": "sets/24020.json",
+      "hash": "ff6d22e34bee"
+    },
+    {
+      "id": "24360",
+      "name": "UEX02BT: Jujutsu Kaisen Vol.2 Release Event Cards",
+      "abbreviation": "UEX02BT_RE",
+      "releaseDate": "2025-06-20T00:00:00",
+      "cardCount": 61,
+      "file": "sets/24360.json",
+      "hash": "41b512089936"
+    },
+    {
+      "id": "24015",
+      "name": "UE08BT: Black Clover",
+      "abbreviation": "UE08BT",
+      "releaseDate": "2025-05-30T00:00:00",
+      "cardCount": 139,
+      "file": "sets/24015.json",
+      "hash": "2cef83cd972d"
+    },
+    {
+      "id": "24016",
+      "name": "UE08ST: Black Clover Starter Deck",
+      "abbreviation": "UE08ST",
+      "releaseDate": "2025-05-30T00:00:00",
+      "cardCount": 27,
+      "file": "sets/24016.json",
+      "hash": "75647a2738ad"
+    },
+    {
+      "id": "24014",
+      "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
+      "abbreviation": "UEX01BT",
+      "releaseDate": "2025-05-30T00:00:00",
+      "cardCount": 103,
+      "file": "sets/24014.json",
+      "hash": "fb8ee14bab4a"
+    },
+    {
+      "id": "24322",
+      "name": "UE08BT: Black Clover Release Event Cards",
+      "abbreviation": "UE08BT_RE",
+      "releaseDate": "2025-05-23T00:00:00",
+      "cardCount": 71,
+      "file": "sets/24322.json",
+      "hash": "156e74ecb030"
+    },
+    {
+      "id": "24323",
+      "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2 Release Event Cards",
+      "abbreviation": "UEX01BT_RE",
+      "releaseDate": "2025-05-23T00:00:00",
+      "cardCount": 55,
+      "file": "sets/24323.json",
+      "hash": "7081cb019df9"
+    },
+    {
+      "id": "23954",
+      "name": "UE07BT: Sword Art Online",
+      "abbreviation": "UE07BT",
+      "releaseDate": "2025-05-02T00:00:00",
+      "cardCount": 145,
+      "file": "sets/23954.json",
+      "hash": "3e96ef21cfc2"
+    },
+    {
+      "id": "24312",
+      "name": "UE07BT: Sword Art Online Release Event Cards",
+      "abbreviation": "UE07BT_RE",
+      "releaseDate": "2025-04-25T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24312.json",
+      "hash": "b7a6f3e045e5"
+    },
+    {
+      "id": "23953",
+      "name": "UE07ST: Sword Art Online Starter Deck",
+      "abbreviation": "UE07ST",
+      "releaseDate": "2025-04-25T00:00:00",
+      "cardCount": 22,
+      "file": "sets/23953.json",
+      "hash": "123cc4c572c4"
+    },
+    {
+      "id": "23780",
+      "name": "UE06BT: One Punch Man",
+      "abbreviation": "UE06BT",
+      "releaseDate": "2025-03-07T00:00:00",
+      "cardCount": 144,
+      "file": "sets/23780.json",
+      "hash": "9bcd7541e35c"
+    },
+    {
+      "id": "24259",
+      "name": "UE06BT: One Punch Man Release Event Cards",
+      "abbreviation": "UE06BT_RE",
+      "releaseDate": "2025-02-28T00:00:00",
+      "cardCount": 72,
+      "file": "sets/24259.json",
+      "hash": "90ef0863e1fb"
+    },
+    {
+      "id": "23781",
+      "name": "UE06ST: One Punch Man Starter Deck",
+      "abbreviation": "UE06ST",
+      "releaseDate": "2025-02-28T00:00:00",
+      "cardCount": 22,
+      "file": "sets/23781.json",
+      "hash": "e97a37b86e14"
+    },
+    {
+      "id": "23790",
+      "name": "UE05BT: Demon Slayer: Kimetsu no Yaiba",
+      "abbreviation": "UE05BT",
+      "releaseDate": "2025-01-24T00:00:00",
+      "cardCount": 156,
+      "file": "sets/23790.json",
+      "hash": "3a9fad0cbf56"
+    },
+    {
+      "id": "23994",
+      "name": "UE05BT: Demon Slayer: Kimetsu no Yaiba Release Event Cards",
+      "abbreviation": "UE05BT_RE",
+      "releaseDate": "2025-01-17T00:00:00",
+      "cardCount": 78,
+      "file": "sets/23994.json",
+      "hash": "e94e76c05c83"
+    },
+    {
+      "id": "23789",
+      "name": "UE05ST: Demon Slayer: Kimetsu no Yaiba Starter Deck",
+      "abbreviation": "UE05ST",
+      "releaseDate": "2025-01-17T00:00:00",
+      "cardCount": 22,
+      "file": "sets/23789.json",
+      "hash": "02a3a154a2de"
+    },
+    {
+      "id": "23757",
+      "name": "UE04BT: CODE GEASS: Lelouch of the Rebellion",
+      "abbreviation": "UE04BT",
+      "releaseDate": "2024-12-13T00:00:00",
+      "cardCount": 143,
+      "file": "sets/23757.json",
+      "hash": "fbeb996efd7d"
+    },
+    {
+      "id": "23931",
+      "name": "UE04BT: CODE GEASS: Lelouch of the Rebellion Release Event Cards",
+      "abbreviation": "UE04BT_RE",
+      "releaseDate": "2024-12-13T00:00:00",
+      "cardCount": 77,
+      "file": "sets/23931.json",
+      "hash": "aa007eaf06e2"
+    },
+    {
+      "id": "23526",
+      "name": "UE03BT: Jujutsu Kaisen",
+      "abbreviation": "UE03BT",
+      "releaseDate": "2024-11-22T00:00:00",
+      "cardCount": 133,
+      "file": "sets/23526.json",
+      "hash": "961c23b06bd8"
+    },
+    {
+      "id": "23825",
+      "name": "UE03BT: Jujutsu Kaisen Release Event Cards",
+      "abbreviation": "UE03BT_RE",
+      "releaseDate": "2024-11-22T00:00:00",
+      "cardCount": 72,
+      "file": "sets/23825.json",
+      "hash": "e7c120cf5603"
+    },
+    {
+      "id": "23747",
+      "name": "UE03ST: Jujutsu Kaisen Starter Deck",
+      "abbreviation": "UE03ST",
+      "releaseDate": "2024-11-22T00:00:00",
+      "cardCount": 22,
+      "file": "sets/23747.json",
+      "hash": "51e72a17335b"
+    },
+    {
+      "id": "23522",
+      "name": "UE01BT: BLEACH: Thousand-Year Blood War",
+      "abbreviation": "UE01BT",
+      "releaseDate": "2024-10-04T00:00:00",
+      "cardCount": 135,
+      "file": "sets/23522.json",
+      "hash": "47172f6c4897"
+    },
+    {
+      "id": "23521",
+      "name": "UE02BT: HUNTER X HUNTER",
+      "abbreviation": "UE02BT",
+      "releaseDate": "2024-10-04T00:00:00",
+      "cardCount": 141,
+      "file": "sets/23521.json",
+      "hash": "eec36fd273aa"
+    },
+    {
+      "id": "23753",
+      "name": "UE01BT: BLEACH: Thousand-Year Blood War Release Event Cards",
+      "abbreviation": "UE01BT_RE",
+      "releaseDate": "2024-09-27T00:00:00",
+      "cardCount": 71,
+      "file": "sets/23753.json",
+      "hash": "37686d9fb595"
+    },
+    {
+      "id": "23523",
+      "name": "UE01ST: BLEACH: Thousand-Year Blood War Starter Deck",
+      "abbreviation": "UE01ST",
+      "releaseDate": "2024-09-27T00:00:00",
+      "cardCount": 22,
+      "file": "sets/23523.json",
+      "hash": "d92b29204c41"
+    },
+    {
+      "id": "23754",
+      "name": "UE02BT: HUNTER X HUNTER Release Event Cards",
+      "abbreviation": "UE02BT_RE",
+      "releaseDate": "2024-09-27T00:00:00",
+      "cardCount": 75,
+      "file": "sets/23754.json",
+      "hash": "dddc2599cb23"
+    },
+    {
+      "id": "23524",
+      "name": "UE02ST: HUNTER X HUNTER Starter Deck",
+      "abbreviation": "UE02ST",
+      "releaseDate": "2024-09-27T00:00:00",
+      "cardCount": 22,
+      "file": "sets/23524.json",
+      "hash": "30c481b8e4be"
+    },
+    {
+      "id": "23594",
+      "name": "UE01ST: BLEACH: Thousand-Year Blood War Super Pre-Release Starter Deck",
+      "abbreviation": "UE01ST_PRE",
+      "releaseDate": "2024-08-23T00:00:00",
+      "cardCount": 21,
+      "file": "sets/23594.json",
+      "hash": "23d3afdac8c2"
+    },
+    {
+      "id": "23595",
+      "name": "UE02ST: HUNTER X HUNTER Super Pre-Release Starter Deck",
+      "abbreviation": "UE02ST_PRE",
+      "releaseDate": "2024-08-23T00:00:00",
+      "cardCount": 21,
+      "file": "sets/23595.json",
+      "hash": "ebf3bb14415b"
+    },
+    {
+      "id": "23739",
+      "name": "Union Arena Promotion Cards",
+      "abbreviation": "UEPR",
+      "releaseDate": "2024-08-01T00:00:00",
+      "cardCount": 344,
+      "file": "sets/23739.json",
+      "hash": "a331be34f3e2"
+    }
+  ],
+  "prices": {
+    "file": "prices.json",
+    "hash": "f63a3a9a7320",
+    "count": 7088
+  }
+}
