@@ -50,6 +50,15 @@ jobs:
           fi
 
       # Skipped until the Cloudflare secrets are added in the repo settings.
+      - name: Create the Cloudflare Pages project if it doesn't exist
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force)
+        uses: cloudflare/wrangler-action@v3
+        continue-on-error: true # fails harmlessly once the project exists
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create arena-box-data --production-branch=main
+
       - name: Deploy to Cloudflare Pages
         if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force)
         uses: cloudflare/wrangler-action@v3

@@ -51,7 +51,7 @@ It makes about 170 requests (1 per set for cards, 1 per set for prices), pausing
 
 ## Cloudflare setup
 
-The deploy step is skipped until these repository secrets exist (Settings → Secrets and variables → Actions):
+The job creates the Pages project on its first deploy. The deploy steps are skipped until these repository secrets exist (Settings → Secrets and variables → Actions):
 
 - `CLOUDFLARE_ACCOUNT_ID`
 - `CLOUDFLARE_API_TOKEN`: a token with the **Cloudflare Pages: Edit** permission.
