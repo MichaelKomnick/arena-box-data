@@ -1,10 +1,16 @@
-# Cloudflare Pages response headers.
-# The manifest changes daily and is tiny: short cache so apps see updates quickly.
-# Set and price files are named by content in the manifest (hash), so they can cache longer.
-/v1/manifest.json
-  Cache-Control: public, max-age=300
+# Cloudflare Pages response headers. Cloudflare combines every rule that matches a
+# path, so each header is set by exactly one rule.
+
+# Any file: readable from anywhere (the data is public).
+/*
   Access-Control-Allow-Origin: *
 
-/v1/*
+# The manifest changes daily and is tiny: short cache so apps see updates quickly.
+/v1/manifest.json
+  Cache-Control: public, max-age=300
+
+# Set and price files change at most daily; the manifest's hashes say when.
+/v1/sets/*
   Cache-Control: public, max-age=3600
-  Access-Control-Allow-Origin: *
+/v1/prices.json
+  Cache-Control: public, max-age=3600
