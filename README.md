@@ -35,19 +35,20 @@ A card:
 
 - `id` is TCGplayer's product ID. Special versions (box toppers, parallels like `R*`, release-event cards) are separate cards with the same `number`.
 - Sealed products (boxes, packs) are left out.
+- `art` (only on cards whose number also exists with a different number of rarity stars, i.e. alt arts): a fingerprint of the card's artwork, the average color in a 6 × 8 grid at 4 bits per channel, base64url. The app compares it with the photo to tell SR / SR★ / SR★★ apart, since they share number and text. It's a fixed recipe, not a trained model; see `src/art.mjs`. Fingerprints are cached in `cache/art.json` (by image URL), so each image is downloaded once.
 - Images stay on TCGplayer's CDN; swap `_200w` for `_in_1000x1000` for a larger image.
 - A set's `hash` changes only when its cards change, so clients re-download a set only then. `prices.json` changes daily.
 
 ## Running locally
 
-Needs Node 20+, no dependencies.
+Needs Node 20+ and `npm ci` (one small dependency, `jpeg-js`, to read card images).
 
 ```bash
 node src/build.mjs          # skips if tcgcsv hasn't updated since the last build
 node src/build.mjs --force  # rebuild anyway
 ```
 
-It makes about 170 requests (1 per set for cards, 1 per set for prices), pausing 250 ms between them and identifying itself as `ArenaBoxData`, per [tcgcsv's usage guidelines](https://tcgcsv.com/docs).
+It makes about 170 requests (1 per set for cards, 1 per set for prices), pausing 250 ms between them and identifying itself as `ArenaBoxData`, per [tcgcsv's usage guidelines](https://tcgcsv.com/docs). Card images for new alt arts are fetched from TCGplayer's CDN with a 120 ms pause; the first run fetched about 2,300, later runs only new cards'.
 
 ## Cloudflare setup
 

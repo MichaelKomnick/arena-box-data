@@ -10,6 +10,7 @@
  * No dependencies: Node 20's built-in fetch and crypto.
  */
 import { createHash } from 'node:crypto';
+import { fingerprintJpeg } from './art.mjs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,6 +21,10 @@ const BASE = 'https://tcgcsv.com';
 const CATEGORY = 81; // Union Arena on TCGplayer
 const USER_AGENT = 'ArenaBoxData/0.1';
 const PAUSE_MS = 250;
+/** Fingerprints of card art, kept between runs so each image is fetched once (committed, not published). */
+const ART_CACHE = join(ROOT, 'cache', 'art.json');
+/** Pause between card image downloads from TCGplayer's CDN. */
+const IMAGE_PAUSE_MS = 120;
 const FORMAT = 1;
 
 /** Card details kept from TCGplayer's extendedData (name in TCGplayer -> key in our files). */
@@ -83,6 +88,7 @@ async function main() {
   await rm(join(OUT, 'sets'), { recursive: true, force: true });
   await mkdir(join(OUT, 'sets'), { recursive: true });
 
+  const collected = [];
   for (const g of groups) {
     const products = (await get(`/tcgplayer/${CATEGORY}/${g.groupId}/products`)).results ?? [];
     const priceRows = (await get(`/tcgplayer/${CATEGORY}/${g.groupId}/prices`)).results ?? [];
@@ -117,7 +123,12 @@ async function main() {
       if (pr) prices[card.id] = pr;
     }
     if (!cards.length) continue;
+    collected.push({ g, cards });
+  }
 
+  await addArtFingerprints(collected.flatMap((x) => x.cards));
+
+  for (const { g, cards } of collected) {
     cards.sort((a, b) => a.number.localeCompare(b.number) || a.name.localeCompare(b.name));
     const file = `sets/${g.groupId}.json`;
     const body = stringify({
@@ -157,6 +168,48 @@ async function main() {
   };
   await writeFile(join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   console.log(`Done: ${sets.length} sets, ${cardTotal} cards, ${manifest.prices.count} prices, ${requests} requests.`);
+}
+
+/**
+ * Alt arts (SR vs SR* vs SR**…) share a card number and text, so the app tells them apart by
+ * their artwork. Fingerprint every card whose number also exists with a different number of
+ * rarity stars; other cards don't need one. Images are fetched once and cached by URL.
+ */
+async function addArtFingerprints(cards) {
+  const stars = (c) => (c.rarity ?? '').split('*').length - 1;
+  const byShort = new Map();
+  for (const c of cards) {
+    const k = c.number.split('/').pop();
+    byShort.set(k, [...(byShort.get(k) ?? []), c]);
+  }
+  const cache = (await readJson(ART_CACHE)) ?? {};
+  let fetched = 0, failed = 0, used = 0;
+  for (const group of byShort.values()) {
+    if (new Set(group.map(stars)).size < 2) continue;
+    for (const c of group) {
+      if (!c.image) continue;
+      let fp = cache[c.image];
+      if (!fp) {
+        try {
+          await sleep(IMAGE_PAUSE_MS);
+          const res = await fetch(c.image, { headers: { 'User-Agent': USER_AGENT } });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          fp = fingerprintJpeg(new Uint8Array(await res.arrayBuffer()));
+          cache[c.image] = fp;
+          fetched++;
+        } catch (e) {
+          failed++;
+          continue; // no fingerprint: the app falls back to asking
+        }
+      }
+      c.art = fp;
+      used++;
+    }
+  }
+  const sorted = Object.fromEntries(Object.entries(cache).sort(([a], [b]) => a.localeCompare(b)));
+  await mkdir(dirname(ART_CACHE), { recursive: true });
+  await writeFile(ART_CACHE, JSON.stringify(sorted, null, 1) + '\n');
+  console.log(`Art fingerprints: ${used} cards (${fetched} new images, ${failed} failed).`);
 }
 
 const round = (n) => Math.round(n * 100) / 100;
