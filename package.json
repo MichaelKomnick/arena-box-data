@@ -4,9 +4,14 @@
   "private": true,
   "description": "Daily Union Arena card catalog for the ArenaBox app, built from tcgcsv.com and published as static JSON.",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "node src/build.mjs",
     "build:force": "node src/build.mjs --force"
+  },
+  "dependencies": {
+    "jpeg-js": "0.4.4"
   }
 }
