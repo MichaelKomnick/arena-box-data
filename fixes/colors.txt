@@ -7,3 +7,5 @@
 #
 # Example:
 #   RNK-1-097 Red   # I Absolutely Can't Let Myself Lose!
+
+TKG-1-102 Purple   # Ken Kaneki (102): art covers the cost diamond; the data and border are right
