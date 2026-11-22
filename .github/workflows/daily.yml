@@ -3,6 +3,9 @@ name: Daily catalog
 on:
   schedule:
     - cron: '30 20 * * *' # 20:30 UTC, after tcgcsv's ~20:00 UTC daily update
+  push:
+    branches: [main]
+    paths: ['fixes/**'] # a color fix was edited: redo colors (no tcgcsv download) and publish
   workflow_dispatch:
     inputs:
       force:
@@ -16,11 +19,12 @@ concurrency:
 
 permissions:
   contents: write # commit the day's data, which also keeps a price history
+  issues: write # the "Cards need a color check" issue
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -35,7 +39,26 @@ jobs:
         run: npm ci
 
       - name: Build catalog from tcgcsv
-        run: node src/build.mjs ${{ inputs.force && '--force' || '' }}
+        run: node src/build.mjs ${{ github.event_name == 'push' && '--colors-only' || (inputs.force && '--force' || '') }}
+
+      # Cards whose color needs a person (see src/colors.mjs): kept in one open issue. GitHub
+      # notifies on a new issue or comment, so a comment is added whenever the list changes.
+      - name: Update the color check issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Cards need a color check
+        run: |
+          num=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq "map(select(.title == env.TITLE)) | .[0].number // empty")
+          if [ -s cache/color-review.md ]; then
+            if [ -z "$num" ]; then
+              gh issue create --title "$TITLE" --body-file cache/color-review.md
+            elif [ "$(gh issue view "$num" --json body --jq .body)" != "$(cat cache/color-review.md)" ]; then
+              gh issue edit "$num" --body-file cache/color-review.md
+              gh issue comment "$num" --body "The list changed: $(grep -c '^| [A-Z0-9]*-' cache/color-review.md || true) cards to check now."
+            fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Every card has a color now."
+          fi
 
       - name: Commit changed data
         id: commit
@@ -54,7 +77,7 @@ jobs:
 
       # Skipped until the Cloudflare secrets are added in the repo settings.
       - name: Create the Cloudflare Pages project if it doesn't exist
-        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force)
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force || github.event_name == 'push')
         uses: cloudflare/wrangler-action@v3
         continue-on-error: true # fails harmlessly once the project exists
         with:
@@ -63,7 +86,7 @@ jobs:
           command: pages project create arena-box-data --production-branch=main
 
       - name: Deploy to Cloudflare Pages
-        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force)
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.commit.outputs.changed == 'true' || inputs.force || github.event_name == 'push')
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

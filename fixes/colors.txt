@@ -1,0 +1,9 @@
+# Card color fixes for the daily catalog build.
+#
+# One card per line: the card number (the part after the "/"), then its color
+# (Red, Blue, Green, Yellow or Purple). Anything after # is a note.
+# A line here wins over TCGplayer's data and over the color read from the card picture,
+# and covers every printing of that number.
+#
+# Example:
+#   RNK-1-097 Red   # I Absolutely Can't Let Myself Lose!
