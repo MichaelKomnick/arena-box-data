@@ -3,7 +3,11 @@
  *
  * Every card has its energy cost in a diamond at the top left, filled with the card's color.
  * Alt arts drop the colored border but keep the diamond, so the diamond is what we sample:
- * the hue of its colored pixels (the white number and dark outline are skipped).
+ * the hue of its colored pixels (the number and outline are skipped).
+ *
+ * The cost number inside the diamond is black. When the middle of the diamond has no dark
+ * pixels, the diamond isn't really there (art covers it, as on Ken Kaneki TKG-1-102, or a gold
+ * promo diamond), so the reading is never treated as sure.
  *
  * The hue ranges were checked against every card whose color the data already gives; run
  * `npm run check-colors` after changing anything here.
@@ -19,17 +23,28 @@ const HALF = 9;
 /** Hue histogram: 36 bins of 10 degrees. */
 const BINS = 36;
 
-/** Hue (0-359) of colored pixels inside the cost diamond, as a 36-bin histogram. */
+/** Half-size of the diamond's middle, where the black cost number is. */
+const NUMBER_HALF = 5;
+
+/**
+ * Hue (0-359) of colored pixels inside the cost diamond as a 36-bin histogram, followed by two
+ * more values: dark pixels in the diamond's middle, and all pixels there (for the number check).
+ */
 export function diamondHistogram(data, width) {
   const k = width / 200;
-  const hist = new Array(BINS).fill(0);
+  const hist = new Array(BINS + 2).fill(0);
   const cx = CX * k, cy = CY * k, half = HALF * k;
   for (let y = Math.floor(cy - half); y <= Math.ceil(cy + half); y++) {
     for (let x = Math.floor(cx - half); x <= Math.ceil(cx + half); x++) {
-      if (Math.abs(x - cx) + Math.abs(y - cy) > half) continue; // outside the diamond
+      const dist = Math.abs(x - cx) + Math.abs(y - cy);
+      if (dist > half) continue; // outside the diamond
       const i = (y * width + x) * 4;
       const r = data[i], g = data[i + 1], b = data[i + 2];
       const max = Math.max(r, g, b), min = Math.min(r, g, b);
+      if (dist <= NUMBER_HALF * k) {
+        hist[BINS + 1]++;
+        if (max < 80) hist[BINS]++; // part of the black number
+      }
       if (max < 70 || (max - min) / max < 0.35) continue; // dark outline or white number
       let h;
       const d = max - min;
@@ -60,17 +75,20 @@ function hueColor(h) {
 export function classify(hist) {
   const votes = Object.fromEntries(COLORS.map((c) => [c, 0]));
   let total = 0;
-  hist.forEach((n, i) => {
-    votes[BIN_COLOR[i]] += n;
-    total += n;
-  });
+  for (let i = 0; i < BINS; i++) {
+    votes[BIN_COLOR[i]] += hist[i];
+    total += hist[i];
+  }
   const [color, n] = Object.entries(votes).sort((a, b) => b[1] - a[1])[0];
   const share = total ? n / total : 0;
-  return { color: total ? color : null, share, pixels: total, sure: total >= MIN_PIXELS && share >= MIN_SHARE };
+  const numberShown = hist[BINS + 1] ? hist[BINS] / hist[BINS + 1] >= MIN_NUMBER : true;
+  return { color: total ? color : null, share, pixels: total, numberShown, sure: numberShown && total >= MIN_PIXELS && share >= MIN_SHARE };
 }
 /** Thresholds for trusting the picture (tuned with `npm run check-colors`). */
 export const MIN_PIXELS = 40;
 export const MIN_SHARE = 0.75;
+/** Share of the diamond's middle that must be dark (the black number) for the diamond to count. */
+export const MIN_NUMBER = 0.05;
 
 /** Histogram for a JPEG picture. */
 export function histogramJpeg(bytes) {
@@ -90,7 +108,7 @@ export async function loadHistograms(urls, cache, { userAgent, pauseMs = 120, fr
   const { readFile } = await import('node:fs/promises');
   let fetched = 0, failed = 0;
   for (const url of urls) {
-    if (cache[url]) continue;
+    if (cache[url] && cache[url].split('.').length === BINS + 2) continue; // older entries lack the number check
     try {
       let bytes;
       if (fromDir) bytes = await readFile(`${fromDir}/${url.split('/').pop()}`).catch(() => null);

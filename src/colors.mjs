@@ -84,11 +84,11 @@ export function assignColors(cards, hists, fixes) {
       color = mostCommon(group.map((c) => ENERGY[String(c.generatedEnergy ?? '').trim()[0]])) ?? mostCommon(group.map(dataColor));
       if (color) {
         counts.data++;
-        // Most pictures of this card say otherwise. Either the data is wrong (Dark Triad BCV-1-032
-        // is Purple, not Blue) or art covers the cost diamond (Ken Kaneki TKG-1-102). The data is
-        // kept, and a person decides.
+        // Most sure pictures of this card say otherwise (a sure reading needs the black cost number
+        // in the diamond, so art covering it doesn't count): the data is probably wrong, like
+        // Dark Triad BCV-1-032 (Purple, not Blue). The data is kept until a person decides.
         const against = sure.filter((p) => p.color !== color).length;
-        if (picture && picture !== color && against > sure.length / 2) review.push(entry(color, `data says ${color}, picture says ${picture}; using the data (art may cover the cost diamond, or the data may be wrong)`));
+        if (picture && picture !== color && against > sure.length / 2) review.push(entry(color, `data says ${color}, picture says ${picture}; using the data until a fix says otherwise (the data may be wrong)`));
       } else if (picture) {
         color = picture;
         counts.picture++;
