@@ -4,6 +4,8 @@
  *
  *   node src/build.mjs          skip if tcgcsv hasn't updated since the last build
  *   node src/build.mjs --force  rebuild anyway
+ *   node src/build.mjs --colors-only  redo only card colors on the files already built (after
+ *                                     fixes/colors.txt changes; doesn't contact tcgcsv)
  *
  * tcgcsv's rules (https://tcgcsv.com/docs): check last-updated.txt first, sync at
  * most once a day, send a custom User-Agent, and pause between requests.
@@ -11,6 +13,8 @@
  */
 import { createHash } from 'node:crypto';
 import { fingerprintJpeg } from './art.mjs';
+import { loadHistograms } from './color.mjs';
+import { assignColors, isActionPoint, readFixes, reviewMarkdown } from './colors.mjs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -23,6 +27,12 @@ const USER_AGENT = 'ArenaBoxData/0.1';
 const PAUSE_MS = 250;
 /** Fingerprints of card art, kept between runs so each image is fetched once (committed, not published). */
 const ART_CACHE = join(ROOT, 'cache', 'art.json');
+/** Cost-diamond color samples, kept between runs like the art cache (committed, not published). */
+const COLOR_CACHE = join(ROOT, 'cache', 'color.json');
+/** Color fixes kept by a person (see src/colors.mjs). */
+const COLOR_FIXES = join(ROOT, 'fixes', 'colors.txt');
+/** Cards that need a person to check their color; the workflow turns this into a GitHub issue. */
+const COLOR_REVIEW = join(ROOT, 'cache', 'color-review.md');
 /** Pause between card image downloads from TCGplayer's CDN. */
 const IMAGE_PAUSE_MS = 120;
 const FORMAT = 1;
@@ -72,6 +82,7 @@ async function readJson(path) {
 const stringify = (v) => JSON.stringify(v);
 
 async function main() {
+  if (process.argv.includes('--colors-only')) return recolor();
   const force = process.argv.includes('--force');
   const sourceUpdatedAt = (await get('/last-updated.txt', { json: false })).trim();
   const previous = await readJson(join(OUT, 'manifest.json'));
@@ -127,6 +138,7 @@ async function main() {
   }
 
   await addArtFingerprints(collected.flatMap((x) => x.cards));
+  await addColors(collected.flatMap((x) => x.cards));
 
   for (const { g, cards } of collected) {
     cards.sort((a, b) => a.number.localeCompare(b.number) || a.name.localeCompare(b.name));
@@ -210,6 +222,41 @@ async function addArtFingerprints(cards) {
   await mkdir(dirname(ART_CACHE), { recursive: true });
   await writeFile(ART_CACHE, JSON.stringify(sorted, null, 1) + '\n');
   console.log(`Art fingerprints: ${used} cards (${fetched} new images, ${failed} failed).`);
+}
+
+/** Re-apply colors to the set files already in public/v1 and update their hashes in the manifest. */
+async function recolor() {
+  const manifest = await readJson(join(OUT, 'manifest.json'));
+  if (!manifest) throw new Error('No catalog built yet; run a full build first.');
+  const files = await Promise.all(manifest.sets.map(async (s) => ({ entry: s, data: await readJson(join(OUT, s.file)) })));
+  for (const f of files) for (const c of f.data.cards) delete c.color;
+  await addColors(files.flatMap((f) => f.data.cards));
+  for (const f of files) {
+    const body = stringify(f.data);
+    await writeFile(join(OUT, f.entry.file), body);
+    f.entry.hash = hash(body);
+  }
+  manifest.generatedAt = new Date().toISOString();
+  await writeFile(join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+  console.log(`Recolored ${files.length} sets.`);
+}
+
+/**
+ * Every card gets a `color` (see src/colors.mjs). The cost diamond on each picture is sampled
+ * once and cached, so a daily run only downloads pictures of new cards.
+ */
+async function addColors(cards) {
+  const cache = (await readJson(COLOR_CACHE)) ?? {};
+  const urls = new Set(cards.filter((c) => c.image && !isActionPoint(c)).map((c) => c.image));
+  const { fetched, failed } = await loadHistograms(urls, cache, { userAgent: USER_AGENT, pauseMs: IMAGE_PAUSE_MS });
+  await writeFile(COLOR_CACHE, JSON.stringify(Object.fromEntries(Object.entries(cache).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
+  const { fixes, problems } = await readFixes(COLOR_FIXES);
+  const { review, counts } = assignColors(cards, cache, fixes);
+  await writeFile(COLOR_REVIEW, review.length || problems.length ? reviewMarkdown(review, problems) : '');
+  console.log(
+    `Colors: ${counts.data} from data, ${counts.picture} from pictures, ${counts.fix} from fixes, ${counts.none} unknown; ` +
+      `${review.length} to review (${fetched} new pictures, ${failed} failed).`,
+  );
 }
 
 const round = (n) => Math.round(n * 100) / 100;
