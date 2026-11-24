@@ -2,18 +2,18 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-11-22T20:05:55+0000",
-  "generatedAt": "2026-11-23T01:00:35.507Z",
-  "cardCount": 7206,
+  "sourceUpdatedAt": "2026-11-23T20:05:58+0000",
+  "generatedAt": "2026-11-24T04:31:38.070Z",
+  "cardCount": 7392,
   "sets": [
     {
       "id": "24787",
       "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3",
       "abbreviation": "UEX08BT",
       "releaseDate": "2026-11-13T00:00:00",
-      "cardCount": 125,
+      "cardCount": 130,
       "file": "sets/24787.json",
-      "hash": "ab85a491bd00"
+      "hash": "5039044287b8"
     },
     {
       "id": "24786",
@@ -29,9 +29,9 @@
       "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3 Release Event Cards",
       "abbreviation": "UEX08BT_RE",
       "releaseDate": "2026-11-06T00:00:00",
-      "cardCount": 18,
+      "cardCount": 19,
       "file": "sets/24942.json",
-      "hash": "a4c025637ff6"
+      "hash": "f8f327ea9c07"
     },
     {
       "id": "24743",
@@ -47,9 +47,9 @@
       "name": "UE24BT: Re:ZERO -Starting Life in Another World-",
       "abbreviation": "UE24BT",
       "releaseDate": "2026-09-18T00:00:00",
-      "cardCount": 146,
+      "cardCount": 152,
       "file": "sets/24718.json",
-      "hash": "008d0af63d85"
+      "hash": "ebd40f1e4969"
     },
     {
       "id": "24717",
@@ -65,9 +65,9 @@
       "name": "UEX07BT: Attack on Titan Vol. 2",
       "abbreviation": "UEX07BT",
       "releaseDate": "2026-09-18T00:00:00",
-      "cardCount": 114,
+      "cardCount": 120,
       "file": "sets/24719.json",
-      "hash": "e455116b1700"
+      "hash": "f003d925060d"
     },
     {
       "id": "24873",
@@ -83,9 +83,9 @@
       "name": "UE23BT: Inuyasha",
       "abbreviation": "UE23BT",
       "releaseDate": "2026-08-14T00:00:00",
-      "cardCount": 128,
+      "cardCount": 133,
       "file": "sets/24687.json",
-      "hash": "f9fc46a3b979"
+      "hash": "9da3ce280b86"
     },
     {
       "id": "24816",
@@ -101,9 +101,9 @@
       "name": "UE22BT: CHAINSAW MAN",
       "abbreviation": "UE22BT",
       "releaseDate": "2026-07-31T00:00:00",
-      "cardCount": 130,
+      "cardCount": 133,
       "file": "sets/24642.json",
-      "hash": "a41cbaa1d772"
+      "hash": "0ad38c8bbd64"
     },
     {
       "id": "24778",
@@ -119,18 +119,18 @@
       "name": "UE21BT: The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
       "abbreviation": "UE21BT",
       "releaseDate": "2026-07-10T00:00:00",
-      "cardCount": 138,
+      "cardCount": 140,
       "file": "sets/24709.json",
-      "hash": "cad35124ebde"
+      "hash": "323b425902aa"
     },
     {
       "id": "24543",
       "name": "UE20BT: That Time I Got Reincarnated as a Slime",
       "abbreviation": "UE20BT",
       "releaseDate": "2026-06-26T00:00:00",
-      "cardCount": 267,
+      "cardCount": 280,
       "file": "sets/24543.json",
-      "hash": "c9f2aec44a50"
+      "hash": "7bf81e81b9a2"
     },
     {
       "id": "24735",
@@ -146,9 +146,9 @@
       "name": "UE19BT: SAKAMOTO DAYS",
       "abbreviation": "UE19BT",
       "releaseDate": "2026-05-29T00:00:00",
-      "cardCount": 119,
+      "cardCount": 123,
       "file": "sets/24544.json",
-      "hash": "cf12515033c1"
+      "hash": "66d5f11d418d"
     },
     {
       "id": "24712",
@@ -164,9 +164,9 @@
       "name": "UE18BT: Tokyo Ghoul",
       "abbreviation": "UE18BT",
       "releaseDate": "2026-04-24T00:00:00",
-      "cardCount": 152,
+      "cardCount": 158,
       "file": "sets/24512.json",
-      "hash": "86e4773c795b"
+      "hash": "d8158f1699a9"
     },
     {
       "id": "24513",
@@ -191,9 +191,9 @@
       "name": "UE17BT: SOLO LEVELING",
       "abbreviation": "UE17BT",
       "releaseDate": "2026-03-20T00:00:00",
-      "cardCount": 123,
+      "cardCount": 130,
       "file": "sets/24511.json",
-      "hash": "cd7a9d68e0a8"
+      "hash": "a4eb4f0c1fb3"
     },
     {
       "id": "24624",
@@ -209,9 +209,9 @@
       "name": "UE16BT: KAGURABACHI",
       "abbreviation": "UE16BT",
       "releaseDate": "2026-02-27T00:00:00",
-      "cardCount": 130,
+      "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "3e480000346e"
+      "hash": "d98f23bb3204"
     },
     {
       "id": "24606",
@@ -227,9 +227,9 @@
       "name": "UE15BT: Evangelion: New Theatrical Edition",
       "abbreviation": "UE15BT",
       "releaseDate": "2026-01-30T00:00:00",
-      "cardCount": 138,
+      "cardCount": 144,
       "file": "sets/24507.json",
-      "hash": "1137438ae7e2"
+      "hash": "96569687c240"
     },
     {
       "id": "24508",
@@ -245,9 +245,9 @@
       "name": "UEX06BT: Sword Art Online Vol.2",
       "abbreviation": "UEX06BT",
       "releaseDate": "2026-01-30T00:00:00",
-      "cardCount": 116,
+      "cardCount": 122,
       "file": "sets/24509.json",
-      "hash": "89199740dce4"
+      "hash": "81373eac6600"
     },
     {
       "id": "24563",
@@ -272,9 +272,9 @@
       "name": "UEX05BT: Demon Slayer: Kimetsu no Yaiba Vol.2",
       "abbreviation": "UEX05BT",
       "releaseDate": "2025-12-12T00:00:00",
-      "cardCount": 113,
+      "cardCount": 117,
       "file": "sets/24329.json",
-      "hash": "1026db6c84c1"
+      "hash": "0adb6776fba8"
     },
     {
       "id": "24548",
@@ -290,9 +290,9 @@
       "name": "UE14BT: GODDESS OF VICTORY: NIKKE",
       "abbreviation": "UE14BT",
       "releaseDate": "2025-11-28T00:00:00",
-      "cardCount": 178,
+      "cardCount": 185,
       "file": "sets/24328.json",
-      "hash": "367ad2e408e2"
+      "hash": "70a8a541aebd"
     },
     {
       "id": "24534",
@@ -310,25 +310,25 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 12,
       "file": "sets/24316.json",
-      "hash": "e2f8fe6b63cd"
+      "hash": "66625628c6ad"
     },
     {
       "id": "24261",
       "name": "UE12BT: Kaiju No. 8",
       "abbreviation": "UE12BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 120,
+      "cardCount": 121,
       "file": "sets/24261.json",
-      "hash": "1d3421acc945"
+      "hash": "8f692d486522"
     },
     {
       "id": "24262",
       "name": "UE13BT: Yu Yu Hakusho: Ghost Files",
       "abbreviation": "UE13BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 172,
+      "cardCount": 175,
       "file": "sets/24262.json",
-      "hash": "9a3cd3e1912e"
+      "hash": "5fe87310427c"
     },
     {
       "id": "24466",
@@ -353,9 +353,9 @@
       "name": "UE11BT: Rurouni Kenshin",
       "abbreviation": "UE11BT",
       "releaseDate": "2025-09-26T00:00:00",
-      "cardCount": 140,
+      "cardCount": 146,
       "file": "sets/24255.json",
-      "hash": "44e0653b5dd4"
+      "hash": "a40e651cbdef"
     },
     {
       "id": "24256",
@@ -371,9 +371,9 @@
       "name": "UEX04BT: HUNTER X HUNTER Vol.2",
       "abbreviation": "UEX04BT",
       "releaseDate": "2025-09-26T00:00:00",
-      "cardCount": 105,
+      "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "dba3e9038b8f"
+      "hash": "b101b8e1085f"
     },
     {
       "id": "24454",
@@ -398,9 +398,9 @@
       "name": "UE10BT: Attack on Titan",
       "abbreviation": "UE10BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 141,
+      "cardCount": 146,
       "file": "sets/24237.json",
-      "hash": "495743e8f42c"
+      "hash": "74a2596a4bb4"
     },
     {
       "id": "24238",
@@ -416,9 +416,9 @@
       "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2",
       "abbreviation": "UEX03BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 103,
+      "cardCount": 108,
       "file": "sets/24393.json",
-      "hash": "cafab46807b5"
+      "hash": "c47c3f50bdfc"
     },
     {
       "id": "24394",
@@ -443,9 +443,9 @@
       "name": "UE09BT: FULLMETAL ALCHEMIST",
       "abbreviation": "UE09BT",
       "releaseDate": "2025-07-25T00:00:00",
-      "cardCount": 143,
+      "cardCount": 149,
       "file": "sets/24065.json",
-      "hash": "0c60e95446ae"
+      "hash": "5de5506e228f"
     },
     {
       "id": "24381",
@@ -470,9 +470,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 126,
+      "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "b6ae9f9d2636"
+      "hash": "eb239e30f962"
     },
     {
       "id": "24360",
@@ -488,9 +488,9 @@
       "name": "UE08BT: Black Clover",
       "abbreviation": "UE08BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 139,
+      "cardCount": 141,
       "file": "sets/24015.json",
-      "hash": "d7fb48a072ea"
+      "hash": "6b0b0f8e94fc"
     },
     {
       "id": "24016",
@@ -506,9 +506,9 @@
       "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
       "abbreviation": "UEX01BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 103,
+      "cardCount": 104,
       "file": "sets/24014.json",
-      "hash": "5d6fa1befae4"
+      "hash": "92be40924b0a"
     },
     {
       "id": "24322",
@@ -533,9 +533,9 @@
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 145,
+      "cardCount": 152,
       "file": "sets/23954.json",
-      "hash": "aa87d98a8137"
+      "hash": "3cd4910cb6dd"
     },
     {
       "id": "24312",
@@ -560,9 +560,9 @@
       "name": "UE06BT: One Punch Man",
       "abbreviation": "UE06BT",
       "releaseDate": "2025-03-07T00:00:00",
-      "cardCount": 144,
+      "cardCount": 150,
       "file": "sets/23780.json",
-      "hash": "151fc6fedb8b"
+      "hash": "7654b83ae46d"
     },
     {
       "id": "24259",
@@ -587,9 +587,9 @@
       "name": "UE05BT: Demon Slayer: Kimetsu no Yaiba",
       "abbreviation": "UE05BT",
       "releaseDate": "2025-01-24T00:00:00",
-      "cardCount": 156,
+      "cardCount": 162,
       "file": "sets/23790.json",
-      "hash": "cc52b091de78"
+      "hash": "c8d10bc80e15"
     },
     {
       "id": "23994",
@@ -614,9 +614,9 @@
       "name": "UE04BT: CODE GEASS: Lelouch of the Rebellion",
       "abbreviation": "UE04BT",
       "releaseDate": "2024-12-13T00:00:00",
-      "cardCount": 143,
+      "cardCount": 150,
       "file": "sets/23757.json",
-      "hash": "bf8b430c8b52"
+      "hash": "f0a3bb22e39e"
     },
     {
       "id": "23931",
@@ -632,9 +632,9 @@
       "name": "UE03BT: Jujutsu Kaisen",
       "abbreviation": "UE03BT",
       "releaseDate": "2024-11-22T00:00:00",
-      "cardCount": 133,
+      "cardCount": 139,
       "file": "sets/23526.json",
-      "hash": "b64d4a529559"
+      "hash": "0afe67c4d872"
     },
     {
       "id": "23825",
@@ -659,18 +659,18 @@
       "name": "UE01BT: BLEACH: Thousand-Year Blood War",
       "abbreviation": "UE01BT",
       "releaseDate": "2024-10-04T00:00:00",
-      "cardCount": 135,
+      "cardCount": 140,
       "file": "sets/23522.json",
-      "hash": "38f409a868f4"
+      "hash": "48ffe14a08fa"
     },
     {
       "id": "23521",
       "name": "UE02BT: HUNTER X HUNTER",
       "abbreviation": "UE02BT",
       "releaseDate": "2024-10-04T00:00:00",
-      "cardCount": 141,
+      "cardCount": 147,
       "file": "sets/23521.json",
-      "hash": "c1b774a8b092"
+      "hash": "d5b930f4011d"
     },
     {
       "id": "23753",
@@ -686,9 +686,9 @@
       "name": "UE01ST: BLEACH: Thousand-Year Blood War Starter Deck",
       "abbreviation": "UE01ST",
       "releaseDate": "2024-09-27T00:00:00",
-      "cardCount": 22,
+      "cardCount": 23,
       "file": "sets/23523.json",
-      "hash": "f5eb4bf4da73"
+      "hash": "2bbeef0203ca"
     },
     {
       "id": "23754",
@@ -704,9 +704,9 @@
       "name": "UE02ST: HUNTER X HUNTER Starter Deck",
       "abbreviation": "UE02ST",
       "releaseDate": "2024-09-27T00:00:00",
-      "cardCount": 22,
+      "cardCount": 23,
       "file": "sets/23524.json",
-      "hash": "18eaed85b5c4"
+      "hash": "95cfddac1851"
     },
     {
       "id": "23594",
@@ -731,14 +731,14 @@
       "name": "Union Arena Promotion Cards",
       "abbreviation": "UEPR",
       "releaseDate": "2024-08-01T00:00:00",
-      "cardCount": 344,
+      "cardCount": 367,
       "file": "sets/23739.json",
-      "hash": "9832592012f8"
+      "hash": "f6173e24c344"
     }
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "3116e35ddd2e",
-    "count": 7090
+    "hash": "2bea24228d1e",
+    "count": 7280
   }
 }
