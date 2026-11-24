@@ -16,6 +16,8 @@ All under `/v1/`:
 | `sets/{id}.json` | One set: `{ id, name, abbreviation, releaseDate, cards: [...] }`. |
 | `prices.json` | `{ sourceUpdatedAt, currency: "USD", prices: { [cardId]: { normal?, foil? } } }`: TCGplayer market price per printing. |
 
+**Foil Action Points:** TCGplayer prices Action Points both Normal and Foil under one product. They're published as two printings: the card (Normal price) and a copy with id `<id>-foil`, name `"<name> (Foil)"` and `foilOf: "<id>"` (Foil price). Other cards TCGplayer prices both ways (the starter decks' SRs, two promos) are the same card either way (every SR is foil), so they keep only the Normal price.
+
 A card:
 
 ```json

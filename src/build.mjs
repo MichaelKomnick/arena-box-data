@@ -132,6 +132,20 @@ async function main() {
       cards.push(card);
       const pr = byProduct.get(p.productId);
       if (pr) prices[card.id] = pr;
+      // TCGplayer prices some cards both Normal and Foil.
+      // - Action Points really come in both: the card keeps its Normal price, and a second
+      //   printing "<name> (Foil)" gets the Foil price, like foil box toppers (which TCGplayer lists
+      //   as products of their own). The app shows and counts each copy at its own printing's price.
+      // - Anything else (the starter decks' SRs, two promos) is the same card either way (every SR
+      //   is foil): keep the Normal price only, where most of it is listed.
+      if (pr?.normal != null && pr?.foil != null) {
+        prices[card.id] = { normal: pr.normal };
+        if (isActionPoint(card)) {
+          const foil = { ...card, id: `${card.id}-foil`, name: `${card.name} (Foil)`, foilOf: card.id };
+          cards.push(foil);
+          prices[foil.id] = { foil: pr.foil };
+        }
+      }
     }
     if (!cards.length) continue;
     collected.push({ g, cards });
