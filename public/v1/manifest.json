@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-11-24T20:05:37+0000",
-  "generatedAt": "2026-11-25T03:37:44.215Z",
+  "sourceUpdatedAt": "2026-11-25T20:06:00+0000",
+  "generatedAt": "2026-11-26T02:57:24.867Z",
   "cardCount": 7393,
   "sets": [
     {
@@ -326,9 +326,9 @@
       "name": "UE13BT: Yu Yu Hakusho: Ghost Files",
       "abbreviation": "UE13BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 175,
+      "cardCount": 176,
       "file": "sets/24262.json",
-      "hash": "5fe87310427c"
+      "hash": "178854f4a332"
     },
     {
       "id": "24466",
@@ -470,9 +470,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 129,
+      "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "eb239e30f962"
+      "hash": "3b2c58316996"
     },
     {
       "id": "24360",
@@ -738,7 +738,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "d0c0fee1f3b6",
-    "count": 7282
+    "hash": "c8514e41fc54",
+    "count": 7281
   }
 }
