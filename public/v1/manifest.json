@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-11-25T20:06:00+0000",
-  "generatedAt": "2026-11-26T02:57:24.867Z",
-  "cardCount": 7393,
+  "sourceUpdatedAt": "2026-11-26T20:05:59+0000",
+  "generatedAt": "2026-11-27T03:00:00.191Z",
+  "cardCount": 7392,
   "sets": [
     {
       "id": "24787",
@@ -191,9 +191,9 @@
       "name": "UE17BT: SOLO LEVELING",
       "abbreviation": "UE17BT",
       "releaseDate": "2026-03-20T00:00:00",
-      "cardCount": 130,
+      "cardCount": 129,
       "file": "sets/24511.json",
-      "hash": "a4eb4f0c1fb3"
+      "hash": "7a64b2587029"
     },
     {
       "id": "24624",
@@ -470,9 +470,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 128,
+      "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "3b2c58316996"
+      "hash": "eb239e30f962"
     },
     {
       "id": "24360",
@@ -506,9 +506,9 @@
       "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
       "abbreviation": "UEX01BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 105,
+      "cardCount": 104,
       "file": "sets/24014.json",
-      "hash": "734176481704"
+      "hash": "92be40924b0a"
     },
     {
       "id": "24322",
@@ -738,7 +738,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "c8514e41fc54",
-    "count": 7281
+    "hash": "9ea8e74b35c6",
+    "count": 7277
   }
 }
