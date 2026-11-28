@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-11-26T20:05:59+0000",
-  "generatedAt": "2026-11-27T03:00:00.191Z",
+  "sourceUpdatedAt": "2026-11-27T20:06:22+0000",
+  "generatedAt": "2026-11-28T02:50:11.744Z",
   "cardCount": 7392,
   "sets": [
     {
@@ -101,9 +101,9 @@
       "name": "UE22BT: CHAINSAW MAN",
       "abbreviation": "UE22BT",
       "releaseDate": "2026-07-31T00:00:00",
-      "cardCount": 133,
+      "cardCount": 134,
       "file": "sets/24642.json",
-      "hash": "0ad38c8bbd64"
+      "hash": "2a1710d1a214"
     },
     {
       "id": "24778",
@@ -488,9 +488,9 @@
       "name": "UE08BT: Black Clover",
       "abbreviation": "UE08BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 141,
+      "cardCount": 140,
       "file": "sets/24015.json",
-      "hash": "6b0b0f8e94fc"
+      "hash": "ab9db61d6771"
     },
     {
       "id": "24016",
@@ -738,7 +738,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "9ea8e74b35c6",
-    "count": 7277
+    "hash": "01024806df30",
+    "count": 7273
   }
 }
