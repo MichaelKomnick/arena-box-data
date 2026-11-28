@@ -5,7 +5,7 @@ on:
     - cron: '30 20 * * *' # 20:30 UTC, after tcgcsv's ~20:00 UTC daily update
   push:
     branches: [main]
-    paths: ['fixes/**'] # a color fix was edited: redo colors (no tcgcsv download) and publish
+    paths: ['fixes/**'] # a color or detail fix was edited: redo fixes (no tcgcsv download) and publish
   workflow_dispatch:
     inputs:
       force:
@@ -19,7 +19,7 @@ concurrency:
 
 permissions:
   contents: write # commit the day's data, which also keeps a price history
-  issues: write # the "Cards need a color check" issue
+  issues: write # the "Cards need a color check" and "Cards need a details check" issues
 
 jobs:
   build:
@@ -39,26 +39,31 @@ jobs:
         run: npm ci
 
       - name: Build catalog from tcgcsv
-        run: node src/build.mjs ${{ github.event_name == 'push' && '--colors-only' || (inputs.force && '--force' || '') }}
+        run: node src/build.mjs ${{ github.event_name == 'push' && '--fixes-only' || (inputs.force && '--force' || '') }}
 
-      # Cards whose color needs a person (see src/colors.mjs): kept in one open issue. GitHub
-      # notifies on a new issue or comment, so a comment is added whenever the list changes.
-      - name: Update the color check issue
+      # Cards that need a person (see src/colors.mjs and src/details.mjs): each list is kept in one
+      # open issue. GitHub notifies on a new issue or comment, so a comment is added whenever a
+      # list changes, and the issue closes when its list is empty.
+      - name: Update the check issues
         env:
           GH_TOKEN: ${{ github.token }}
-          TITLE: Cards need a color check
         run: |
-          num=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq "map(select(.title == env.TITLE)) | .[0].number // empty")
-          if [ -s cache/color-review.md ]; then
-            if [ -z "$num" ]; then
-              gh issue create --title "$TITLE" --body-file cache/color-review.md
-            elif [ "$(gh issue view "$num" --json body --jq .body)" != "$(cat cache/color-review.md)" ]; then
-              gh issue edit "$num" --body-file cache/color-review.md
-              gh issue comment "$num" --body "The list changed: $(grep -c '^| [A-Z0-9]*-' cache/color-review.md || true) cards to check now."
+          update() { # <title> <file> <closing comment>
+            title="$1"; file="$2"
+            num=$(TITLE="$title" gh issue list --state open --search "\"$title\" in:title" --json number,title --jq "map(select(.title == env.TITLE)) | .[0].number // empty")
+            if [ -s "$file" ]; then
+              if [ -z "$num" ]; then
+                gh issue create --title "$title" --body-file "$file"
+              elif [ "$(gh issue view "$num" --json body --jq .body)" != "$(cat "$file")" ]; then
+                gh issue edit "$num" --body-file "$file"
+                gh issue comment "$num" --body "The list changed: $(grep -c '^| [A-Z0-9]*-' "$file" || true) cards to check now."
+              fi
+            elif [ -n "$num" ]; then
+              gh issue close "$num" --comment "$3"
             fi
-          elif [ -n "$num" ]; then
-            gh issue close "$num" --comment "Every card has a color now."
-          fi
+          }
+          update "Cards need a color check" cache/color-review.md "Every card has a color now."
+          update "Cards need a details check" cache/details-review.md "Every card has its details now."
 
       - name: Commit changed data
         id: commit

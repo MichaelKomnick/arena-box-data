@@ -10,7 +10,8 @@
   "scripts": {
     "build": "node src/build.mjs",
     "build:force": "node src/build.mjs --force",
-    "check-colors": "node src/check-colors.mjs"
+    "check-colors": "node src/check-colors.mjs",
+    "check-pictures": "node src/check-pictures.mjs"
   },
   "dependencies": {
     "jpeg-js": "0.4.4"

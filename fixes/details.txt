@@ -1,0 +1,86 @@
+# Card details TCGplayer's data leaves out or gets wrong. See the README ("Card details").
+# One per line: <card number> <detail> <value>   (anything after # is a note)
+# Details: type, energy, ap, bp, generated, activation, trigger. Use "none" for a card that really has none.
+# A printing filed under the wrong card number: <TCGplayer product id> number <real number>, like
+#   630056 number UEPR/BLC-2-032
+
+HTR-1-014 energy 0      # Puhat
+HTR-1-014 ap 1          # Puhat (from the card: ACTION 1, 1000 BP, one blue energy circle)
+HTR-1-014 bp 1000       # Puhat
+HTR-1-014 generated U   # Puhat
+
+# Checked by hand against the card pictures, 2026-11-27.
+AOT-1-094 energy 8        # Eren Jaeger (Attack Titan): confirmed; the reader saw 3
+AOT-2-022 energy 13       # Eren Jaeger (Doomsday Titan): confirmed; the reader saw 4
+AOT-2-022 bp 8000         # Eren Jaeger (Doomsday Titan): confirmed; the reader saw 3000
+AOT-2-034 energy 8        # Rumbling: confirmed; the reader saw 3
+AOT-2-056 bp 4000-        # Pieck Finger (Cart Titan): confirmed; the reader saw 4000+
+BLC-1-081 generated none  # Kenpachi Zaraki (081): makes no energy (it can't be played onto the energy line)
+BLC-2-038 trigger [Raid] Add this card to your hand, or if you have the required energy, perform Raid with it.  # Mayuri Kurotsuchi (038): the data had no trigger
+BLC-3-002 generated U     # Rukia Kuchiki: confirmed; the promo's white filter hid the circle from the reader
+BLC-3-005 generated P     # Renji Abarai: confirmed; the promo's white filter hid the circle from the reader
+CGH-1-021 ap 1            # Nagisa Chiba: the card says ACTION 1; the data said 2
+CGH-2-072 trigger [Active] Choose one character on your field and switch it to active. It gains 3000 BP until the end of the turn.  # Rolo Lamperouge (072): the data had no trigger
+FMA-1-104 generated YY    # Pinako Rockbell: two yellow circles; the data said Y
+FMA-1-110 bp 4000         # Alex Louis Armstrong: the data had no BP
+JJK-1-027 generated none  # Chimera Shadow Garden: makes no energy
+JJK-1-094 generated none  # Self-Embodiment of Perfection: makes no energy
+JJK-3-024 energy 8        # Be Proud. You Were Strong: confirmed; the reader saw 3
+JJK-3-043 bp 4000-        # Yuji Itadori (043): confirmed; the reader saw 4000+
+JJK-3-046 generated RR    # Ui Ui: two red circles; the data said R
+KGR-1-020 bp 3500         # Seichi Samura (020): confirmed; the reader saw 2500
+KGR-1-032 energy 1        # Moku: the card costs 1; the data said 0
+KGR-1-057 bp 3000+        # Chihiro Rokuhira (057): the card says 3000+; the data said 3000
+KJ8-1-028 energy 3        # Iharu Furuhashi (028): the card costs 3; the data said 1
+KMY-1-015 energy 1        # Inosuke Hashibira (015): the card costs 1; the data said 2
+KMY-1-078 generated none  # Inosuke Hashibira (078): makes no energy
+KMY-3-058 generated P     # Karaku: one purple circle; the data said PP
+NIK-1-014 generated YY    # Viper (014): two yellow circles; the regular and promo data said Y (the U* said YY)
+NIK-2-015 energy 10       # Cinderella (015): confirmed; the cost number's unusual color blends into the frame, the reader saw 4
+OPM-1-082 generated R     # Boros (082): one red circle; the data said RR
+RNK-1-097 activation Red  # I Absolutely Can't Let Myself Lose!: the data had no color
+RNK-1-105 bp 4000-        # Kenshin Himura (105): confirmed; the reader saw 4000+
+SAO-1-054 trigger [Draw] Draw a card.  # Sakuya: the data had no trigger
+SAO-1-077 trigger [Draw] Draw a card.  # Yui (077): the data had no trigger
+SAO-1-078 trigger [Draw] Draw a card.  # Yuuki (078): the data had no trigger
+SAO-2-065 bp 3500-        # Klein (065): confirmed; the reader saw 3500+
+SLG-1-004 generated P     # Woo Jinchul: the data had none; one purple circle
+SLG-1-056 trigger none    # Cha Hae-in (056): no trigger on the card; the data said Get
+TKG-1-104 generated P     # Touka Kirishima (104): confirmed; this SR leaves the cost and energy off the art
+
+# Checked by hand against the card pictures, 2026-11-27 (second pass: each printing on its own).
+AOT-1-095 energy 6        # Basement: the card costs 6; the data said 8
+630056 number UEPR/BLC-2-032   # Rukia Kuchiki (Release Event Winner): TCGplayer filed it under Dark Triad's number (BCV-1-032); the card says BLC-2-032
+BCV-1-080 energy 0        # Noelle Silva (080): confirmed on every printing; the reader saw 6 on the plain UEPR promo
+632733 number UEPR/BLC-2-034   # Rukia Kuchiki (034) (Winner): TCGplayer filed it under Uryu Ishida's number (BLC-1-034); the card says BLC-2-034 (rarity UR)
+BLC-1-064 energy 4        # Getsugatensho: confirmed; the reader saw 3 on the R*
+BLC-3-004 generated P+    # Kisuke Urahara: confirmed; the white-filter promo hid the ⊕ from the reader
+BLC-3-007 generated G     # Shunsui Kyoraku: confirmed; the reader saw no circle on the Gold Foil
+BLC-3-008 generated GG    # Kenpachi Zaraki (promo): confirmed; the reader saw no circles on the UEPR printing
+EVA-1-008 energy 3        # Misato Katsuragi (008): confirmed; the reader saw 5 on the R*
+FMA-1-040 generated U     # Edward Elric (040): confirmed; the reader saw a ⊕
+FMA-1-040 activation Blue # Edward Elric (040): the SR* data said Purple
+HTR-1-030 energy 2        # Accompany: confirmed; the reader saw 3 on the C*
+JJK-2-002 energy 3        # Nobara Kugisaki (002): confirmed; the reader saw 5 on the U*
+JJK-3-005 energy 3        # Suguru Geto (005): confirmed; the reader saw 5 on the R*
+KMY-3-021 generated U     # Nezuko Kamado (021): confirmed; the UEPR promo's picture is shrunk inside its frame, so the reader missed the circle
+NIK-1-011 generated Y     # Rapi (011): confirmed; the UEPR promo's picture is shrunk inside its frame, so the reader missed the circle
+NIK-2-003 energy 3        # Marian: confirmed; the reader saw 5 on the regular printing
+NIK-2-015 generated Y     # Cinderella (015): yellow; the Regionals 26-27 promo's data said P
+REZ-1-008 generated Y     # Ram (008): confirmed; the UEPR promo's picture is shrunk inside its frame, so the reader missed the circle
+RLY-1-060 energy 3        # Kusuri Yakuzen (060): confirmed; the reader saw 6 on the SR**
+RNK-1-086 activation Red  # Kenshin Himura (086): red; the Release Event Participation promo's data said Green
+SLG-1-018 energy 3        # Sung Jinwoo (018): costs 3; the Judge promo's data said 2
+SMD-1-031 generated YY    # Lu Shaotang (031): two yellow circles; the SR** data said Y
+SMD-1-067 generated P     # Natsuki Seba (067): confirmed; one printing's picture is cropped differently, so the reader missed the circle
+TSK-2-048 energy 5        # Luminus (048): costs 5; the SR** data said 4
+TSK-2-066 energy 9        # Milim (066): confirmed; the reader saw 0 on the SR**
+YYH-1-091 activation Red  # Youko Kurama (091): red; the regular printing's data said Green
+
+# Third pass, 2026-11-27: printings named differently, and the last few readings.
+632658 number UE08ST/BCV-1-077   # Gaucha Adlai: the starter deck printing of Gauche Adlai (077); TCGplayer misspells the name
+BLC-3-006 generated P     # Byakuya Kuchiki: confirmed; the reader saw no circle on the UEPR promo
+584453 number UEPR/HTR-1-026   # Patch of shore: the release event printing of Strip of Beach, named differently on TCGplayer
+584479 number UEPR/HTR-1-063   # Incredibly fast chop: the release event printing of Scarily Fast Chop, named differently on TCGplayer
+KMY-1-052 energy 6        # Akaza (052): confirmed; the reader saw 5 on the SR*
+TKG-1-102 generated P     # Ken Kaneki (102): confirmed from the official image; TCGplayer's picture leaves the circle off

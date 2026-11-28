@@ -1,0 +1,185 @@
+{
+ "583541": {
+  "energy": null,
+  "ap": null,
+  "bp": null,
+  "generatedEnergy": null
+ },
+ "584445": {
+  "energy": null,
+  "ap": null,
+  "bp": null,
+  "generatedEnergy": null
+ },
+ "587211": {
+  "bp": null
+ },
+ "600547": {
+  "ap": "2"
+ },
+ "604428": {
+  "ap": "2"
+ },
+ "610208": {
+  "energy": "2",
+  "activationEnergy": null
+ },
+ "610213": {
+  "type": null
+ },
+ "611006": {
+  "energy": "2",
+  "activationEnergy": null
+ },
+ "611050": {
+  "type": null
+ },
+ "619538": {
+  "generatedEnergy": "RR"
+ },
+ "619626": {
+  "generatedEnergy": "RR"
+ },
+ "629270": {
+  "trigger": null
+ },
+ "629293": {
+  "trigger": null
+ },
+ "629294": {
+  "trigger": null
+ },
+ "629520": {
+  "trigger": null
+ },
+ "629545": {
+  "trigger": null
+ },
+ "629555": {
+  "trigger": null
+ },
+ "632187": {
+  "trigger": null
+ },
+ "632273": {
+  "trigger": null
+ },
+ "633563": {
+  "activationEnergy": null
+ },
+ "633572": {
+  "activationEnergy": null
+ },
+ "637767": {
+  "generatedEnergy": "R"
+ },
+ "638513": {
+  "activationEnergy": null
+ },
+ "638869": {
+  "generatedEnergy": "R"
+ },
+ "641592": {
+  "generatedEnergy": "Y"
+ },
+ "641598": {
+  "bp": null
+ },
+ "641604": {
+  "bp": null
+ },
+ "643101": {
+  "activationEnergy": "Purple"
+ },
+ "648408": {
+  "trigger": null
+ },
+ "648444": {
+  "activationEnergy": null
+ },
+ "648451": {
+  "activationEnergy": null
+ },
+ "648453": {
+  "activationEnergy": null
+ },
+ "648564": {
+  "energy": "8"
+ },
+ "649488": {
+  "energy": "8"
+ },
+ "653689": {
+  "activationEnergy": null
+ },
+ "654772": {
+  "activationEnergy": null
+ },
+ "654777": {
+  "activationEnergy": "Green"
+ },
+ "658873": {
+  "activationEnergy": "Green"
+ },
+ "659084": {
+  "energy": "1"
+ },
+ "659085": {
+  "energy": "1"
+ },
+ "663862": {
+  "generatedEnergy": "Y"
+ },
+ "664767": {
+  "generatedEnergy": "Y"
+ },
+ "666383": {
+  "generatedEnergy": "PP"
+ },
+ "668288": {
+  "generatedEnergy": "PP"
+ },
+ "674665": {
+  "generatedEnergy": "B"
+ },
+ "674666": {
+  "generatedEnergy": "B"
+ },
+ "677173": {
+  "bp": "3000"
+ },
+ "677468": {
+  "energy": "0"
+ },
+ "678557": {
+  "bp": "3000"
+ },
+ "679251": {
+  "generatedEnergy": "Y"
+ },
+ "679717": {
+  "energy": "4"
+ },
+ "680514": {
+  "energy": "0"
+ },
+ "680544": {
+  "bp": "3000"
+ },
+ "680754": {
+  "energy": "2"
+ },
+ "680760": {
+  "trigger": "[Get] Add this card to your hand."
+ },
+ "682779": {
+  "generatedEnergy": null
+ },
+ "682780": {
+  "generatedEnergy": null,
+  "activationEnergy": null
+ },
+ "707247": {
+  "generatedEnergy": "P"
+ }
+}

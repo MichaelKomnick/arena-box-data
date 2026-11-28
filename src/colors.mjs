@@ -6,10 +6,12 @@
  *   2. the data: generated energy ("P" = Purple), else activation energy (Events have only that).
  *      Activation energy is sometimes wrong (Chihiro KGR-1-012 says "Red;Purple"), so generated
  *      energy wins.
- *   3. the card picture (src/color.mjs), when the data has no color
+ *   3. the card picture, when the data has no color: the cost frame (src/color.mjs), else the
+ *      energy circles at the bottom right (src/picture.mjs)
  * Action Points have no color.
  *
- * Cards a person should look at are returned for the "Cards need a color check" GitHub issue.
+ * Both picture readings are also compared with the data. Cards a person should look at are
+ * returned for the "Cards need a color check" GitHub issue.
  */
 import { readFile } from 'node:fs/promises';
 import { classify, unpackHist } from './color.mjs';
@@ -59,10 +61,11 @@ function mostCommon(values) {
 }
 
 /**
- * Sets `color` on every card that has one. `hists` maps image URL -> packed diamond histogram.
+ * Sets `color` on every card that has one. `hists` maps image URL -> packed frame histogram;
+ * `readings` (optional) maps card id -> picture readings with `circle` (src/details.mjs).
  * Returns the cards to review: { number, name, image, color, reason }.
  */
-export function assignColors(cards, hists, fixes) {
+export function assignColors(cards, hists, fixes, readings) {
   const byNumber = new Map();
   for (const c of cards) {
     const k = shortNumber(c.number);
@@ -75,6 +78,8 @@ export function assignColors(cards, hists, fixes) {
     const pics = group.map((c) => (c.image && hists[c.image] ? { c, ...classify(unpackHist(hists[c.image])) } : null)).filter(Boolean);
     const sure = pics.filter((p) => p.sure);
     const picture = mostCommon(sure.map((p) => p.color));
+    const circles = group.map((c) => readings?.get(c.id)?.circle).filter((r) => r?.sure);
+    const circle = circles.length && circles.every((r) => r.color === circles[0].color) ? circles[0].color : undefined;
     const sample = sure[0]?.c ?? group[0];
     const entry = (color, reason) => ({ number, name: sample.name, image: sample.image, color, reason });
 
@@ -85,14 +90,17 @@ export function assignColors(cards, hists, fixes) {
       if (color) {
         counts.data++;
         // Most sure pictures of this card say otherwise (a sure reading needs the black cost number
-        // in the diamond, so art covering it doesn't count): the data is probably wrong, like
+        // in the frame, so art covering it doesn't count): the data is probably wrong, like
         // Dark Triad BCV-1-032 (Purple, not Blue). The data is kept until a person decides.
         const against = sure.filter((p) => p.color !== color).length;
-        if (picture && picture !== color && against > sure.length / 2) review.push(entry(color, `data says ${color}, picture says ${picture}; using the data until a fix says otherwise (the data may be wrong)`));
-      } else if (picture) {
-        color = picture;
+        const frameAgainst = picture && picture !== color && against > sure.length / 2;
+        if (frameAgainst || (circle && circle !== color))
+          review.push(entry(color, `data says ${color}, ${[frameAgainst && `the frame looks ${picture}`, circle && circle !== color && `the energy circles look ${circle}`].filter(Boolean).join(' and ')}; using the data until a fix says otherwise (the data may be wrong)`));
+      } else if (picture || circle) {
+        color = picture ?? circle;
         counts.picture++;
-        review.push(entry(picture, 'no color in the data; read from the picture'));
+        const both = picture && circle;
+        review.push(entry(color, both && picture !== circle ? `no color in the data; the frame looks ${picture}, the energy circles ${circle}` : `no color in the data; read from the ${picture ? 'frame' : 'energy circles'}${both ? ' and the energy circles agree' : ''}`));
       } else {
         counts.none++;
         review.push(entry(null, 'no color in the data, and the picture is unclear'));
@@ -109,7 +117,7 @@ const FIXES_URL = `https://github.com/${process.env.GITHUB_REPOSITORY ?? 'Michae
 /** Markdown body for the GitHub issue. */
 export function reviewMarkdown(review, problems) {
   const lines = [
-    'The daily catalog build found cards whose color it is not sure about.',
+    'The daily catalog build found cards whose color it is not sure about. It reads the color from the cost frame and from the energy circles at the bottom right of each picture.',
     '',
     `To settle one, add a line to [fixes/colors.txt](${FIXES_URL}) with the card number and its color, for example \`RNK-1-097 Red\`. Adding the line also confirms a picture guess that is right. The card leaves this list on the next build, and this issue closes when the list is empty.`,
     '',
