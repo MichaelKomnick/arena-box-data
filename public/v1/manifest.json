@@ -2,10 +2,19 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-11-29T20:06:01+0000",
-  "generatedAt": "2026-11-30T02:07:51.684Z",
-  "cardCount": 7393,
+  "sourceUpdatedAt": "2026-11-30T20:06:14+0000",
+  "generatedAt": "2026-12-01T09:35:00.412Z",
+  "cardCount": 7671,
   "sets": [
+    {
+      "id": "24849",
+      "name": "UE25BT: My Hero Academia Special Booster",
+      "abbreviation": "UE25BT",
+      "releaseDate": "2026-12-11T00:00:00",
+      "cardCount": 280,
+      "file": "sets/24849.json",
+      "hash": "976fdbd239a5"
+    },
     {
       "id": "24787",
       "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3",
@@ -209,9 +218,9 @@
       "name": "UE16BT: KAGURABACHI",
       "abbreviation": "UE16BT",
       "releaseDate": "2026-02-27T00:00:00",
-      "cardCount": 132,
+      "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "73bb929c5bfb"
+      "hash": "741422468117"
     },
     {
       "id": "24606",
@@ -353,9 +362,9 @@
       "name": "UE11BT: Rurouni Kenshin",
       "abbreviation": "UE11BT",
       "releaseDate": "2025-09-26T00:00:00",
-      "cardCount": 146,
+      "cardCount": 145,
       "file": "sets/24255.json",
-      "hash": "1b7ee97d1286"
+      "hash": "c2013b2d881f"
     },
     {
       "id": "24256",
@@ -443,9 +452,9 @@
       "name": "UE09BT: FULLMETAL ALCHEMIST",
       "abbreviation": "UE09BT",
       "releaseDate": "2025-07-25T00:00:00",
-      "cardCount": 149,
+      "cardCount": 148,
       "file": "sets/24065.json",
-      "hash": "f0fbf4bde4ac"
+      "hash": "a9743ece0656"
     },
     {
       "id": "24381",
@@ -533,9 +542,9 @@
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 152,
+      "cardCount": 153,
       "file": "sets/23954.json",
-      "hash": "6316baf96509"
+      "hash": "6834464b3f84"
     },
     {
       "id": "24312",
@@ -733,12 +742,12 @@
       "releaseDate": "2024-08-01T00:00:00",
       "cardCount": 367,
       "file": "sets/23739.json",
-      "hash": "8ce44e4e333c"
+      "hash": "755932e8d3c4"
     }
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "71ac77ea6247",
+    "hash": "1c604f636df7",
     "count": 7274
   }
 }

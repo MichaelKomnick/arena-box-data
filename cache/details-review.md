@@ -4,9 +4,11 @@ To settle a card, look at its picture and add a line to [fixes/details.txt](http
 
 Details: `type` (Character, Event or Site), `energy` (cost, in the frame), `ap` (ACTION N), `bp` (like 3000, 3000+ or 3000-), `generated` (energy letters for the circles at the bottom right, with + for the ⊕, like PP or U+: P Purple, R Red, U Blue, G Green, Y Yellow), `activation` (its color, like Blue), `trigger` (its trigger text, or none).
 
-**2 cards:**
+**4 cards:**
 
 | Card | Name | Type | What to check | Picture |
 | --- | --- | --- | --- | --- |
 | BLC-2-016 | Ichigo Kurosaki (016) (Box Topper Foil) | Character | **energy**: the data says 0, the picture of Ichigo Kurosaki (Winner) [UEPR] shows 6 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/629794_in_1000x1000.jpg) |
 | BLC-4-065 | Nanao Ise (065) | Character | **generated**: the data says 2 circles, the picture of Nanao Ise (065) (R*) [UEX08BT] shows 3 circles (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/727847_in_1000x1000.jpg) |
+| JJK-3-037 | Suguru Geto (037) | Character | **energy**: the data says 0, the picture of Suguru Geto (Winner) [UEPR] shows 6 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/637758_in_1000x1000.jpg) |
+| YYH-1-025 | Younger Toguro (025) | Character | **energy**: the data says 8, the picture of Younger Toguro (025) (SR**) [UE13BT] shows 6 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/658778_in_1000x1000.jpg) |
