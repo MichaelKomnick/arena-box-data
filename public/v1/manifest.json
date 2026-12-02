@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-11-30T20:06:14+0000",
-  "generatedAt": "2026-12-01T09:35:00.412Z",
-  "cardCount": 7671,
+  "sourceUpdatedAt": "2026-12-01T20:05:31+0000",
+  "generatedAt": "2026-12-02T16:22:20.983Z",
+  "cardCount": 7668,
   "sets": [
     {
       "id": "24849",
@@ -479,9 +479,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 129,
+      "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "c5d9aa2fa810"
+      "hash": "2e889acb3faf"
     },
     {
       "id": "24360",
@@ -641,9 +641,9 @@
       "name": "UE03BT: Jujutsu Kaisen",
       "abbreviation": "UE03BT",
       "releaseDate": "2024-11-22T00:00:00",
-      "cardCount": 139,
+      "cardCount": 137,
       "file": "sets/23526.json",
-      "hash": "798bfda535fa"
+      "hash": "3ca5f30096c9"
     },
     {
       "id": "23825",
@@ -747,7 +747,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "1c604f636df7",
-    "count": 7274
+    "hash": "c348eaf5a203",
+    "count": 7269
   }
 }
