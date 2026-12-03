@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-01T20:05:31+0000",
-  "generatedAt": "2026-12-02T16:22:20.983Z",
-  "cardCount": 7668,
+  "sourceUpdatedAt": "2026-12-03T20:06:15+0000",
+  "generatedAt": "2026-12-03T20:43:00.765Z",
+  "cardCount": 7674,
   "sets": [
     {
       "id": "24849",
@@ -200,9 +200,9 @@
       "name": "UE17BT: SOLO LEVELING",
       "abbreviation": "UE17BT",
       "releaseDate": "2026-03-20T00:00:00",
-      "cardCount": 129,
+      "cardCount": 130,
       "file": "sets/24511.json",
-      "hash": "4a79db09fd6e"
+      "hash": "13adbccee66f"
     },
     {
       "id": "24624",
@@ -326,9 +326,9 @@
       "name": "UE12BT: Kaiju No. 8",
       "abbreviation": "UE12BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 121,
+      "cardCount": 123,
       "file": "sets/24261.json",
-      "hash": "195503b9ac75"
+      "hash": "92a64f95f8a8"
     },
     {
       "id": "24262",
@@ -515,9 +515,9 @@
       "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
       "abbreviation": "UEX01BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 105,
+      "cardCount": 106,
       "file": "sets/24014.json",
-      "hash": "05e3b96de329"
+      "hash": "fe4ce8a121cd"
     },
     {
       "id": "24322",
@@ -596,9 +596,9 @@
       "name": "UE05BT: Demon Slayer: Kimetsu no Yaiba",
       "abbreviation": "UE05BT",
       "releaseDate": "2025-01-24T00:00:00",
-      "cardCount": 162,
+      "cardCount": 163,
       "file": "sets/23790.json",
-      "hash": "19d08ea5bda3"
+      "hash": "11dd82fe0425"
     },
     {
       "id": "23994",
@@ -641,9 +641,9 @@
       "name": "UE03BT: Jujutsu Kaisen",
       "abbreviation": "UE03BT",
       "releaseDate": "2024-11-22T00:00:00",
-      "cardCount": 137,
+      "cardCount": 138,
       "file": "sets/23526.json",
-      "hash": "3ca5f30096c9"
+      "hash": "edb355da34ec"
     },
     {
       "id": "23825",
@@ -747,7 +747,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "c348eaf5a203",
-    "count": 7269
+    "hash": "1bbda5e57511",
+    "count": 7283
   }
 }
