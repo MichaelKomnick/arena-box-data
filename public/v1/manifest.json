@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-03T20:06:15+0000",
-  "generatedAt": "2026-12-03T20:43:00.765Z",
-  "cardCount": 7674,
+  "sourceUpdatedAt": "2026-12-04T20:04:43+0000",
+  "generatedAt": "2026-12-05T02:38:40.162Z",
+  "cardCount": 7683,
   "sets": [
     {
       "id": "24849",
@@ -20,9 +20,9 @@
       "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3",
       "abbreviation": "UEX08BT",
       "releaseDate": "2026-11-13T00:00:00",
-      "cardCount": 130,
+      "cardCount": 131,
       "file": "sets/24787.json",
-      "hash": "5039044287b8"
+      "hash": "4c25e1ec04b7"
     },
     {
       "id": "24786",
@@ -452,9 +452,9 @@
       "name": "UE09BT: FULLMETAL ALCHEMIST",
       "abbreviation": "UE09BT",
       "releaseDate": "2025-07-25T00:00:00",
-      "cardCount": 148,
+      "cardCount": 149,
       "file": "sets/24065.json",
-      "hash": "a9743ece0656"
+      "hash": "f0fbf4bde4ac"
     },
     {
       "id": "24381",
@@ -479,9 +479,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 128,
+      "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "2e889acb3faf"
+      "hash": "c5d9aa2fa810"
     },
     {
       "id": "24360",
@@ -515,9 +515,9 @@
       "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
       "abbreviation": "UEX01BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 106,
+      "cardCount": 105,
       "file": "sets/24014.json",
-      "hash": "fe4ce8a121cd"
+      "hash": "5489275046e7"
     },
     {
       "id": "24322",
@@ -542,9 +542,9 @@
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 153,
+      "cardCount": 152,
       "file": "sets/23954.json",
-      "hash": "6834464b3f84"
+      "hash": "6316baf96509"
     },
     {
       "id": "24312",
@@ -740,14 +740,14 @@
       "name": "Union Arena Promotion Cards",
       "abbreviation": "UEPR",
       "releaseDate": "2024-08-01T00:00:00",
-      "cardCount": 367,
+      "cardCount": 375,
       "file": "sets/23739.json",
-      "hash": "755932e8d3c4"
+      "hash": "fc262c64cf27"
     }
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "1bbda5e57511",
-    "count": 7283
+    "hash": "a72c5d674a5c",
+    "count": 7353
   }
 }
