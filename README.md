@@ -154,3 +154,7 @@ The job creates the Pages project on its first deploy. The deploy steps are skip
 - `CLOUDFLARE_API_TOKEN`: a token with the **Cloudflare Pages: Edit** permission.
 
 The Pages project is named `arena-box-data`, so the files are served at `https://arena-box-data.pages.dev/v1/manifest.json` until a custom domain is added.
+
+## License
+
+The code in this repository (`src/`, the workflow, and the hand-kept `fixes/`) is under [PolyForm Noncommercial 1.0.0](LICENSE.md): free for personal and other non-commercial use, including changing and sharing it; commercial use is not allowed. The card data, names, images and prices come from TCGplayer through [TCGCSV](https://tcgcsv.com), belong to their owners, and aren't covered by this license.
