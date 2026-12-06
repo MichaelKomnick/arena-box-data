@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-04T20:04:43+0000",
-  "generatedAt": "2026-12-05T02:38:40.162Z",
-  "cardCount": 7683,
+  "sourceUpdatedAt": "2026-12-05T20:04:37+0000",
+  "generatedAt": "2026-12-06T01:53:34.826Z",
+  "cardCount": 7682,
   "sets": [
     {
       "id": "24849",
@@ -452,9 +452,9 @@
       "name": "UE09BT: FULLMETAL ALCHEMIST",
       "abbreviation": "UE09BT",
       "releaseDate": "2025-07-25T00:00:00",
-      "cardCount": 149,
+      "cardCount": 148,
       "file": "sets/24065.json",
-      "hash": "f0fbf4bde4ac"
+      "hash": "a9743ece0656"
     },
     {
       "id": "24381",
@@ -479,9 +479,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 129,
+      "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "c5d9aa2fa810"
+      "hash": "2e889acb3faf"
     },
     {
       "id": "24360",
@@ -515,9 +515,9 @@
       "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
       "abbreviation": "UEX01BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 105,
+      "cardCount": 106,
       "file": "sets/24014.json",
-      "hash": "5489275046e7"
+      "hash": "fe4ce8a121cd"
     },
     {
       "id": "24322",
@@ -747,7 +747,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "a72c5d674a5c",
-    "count": 7353
+    "hash": "5aa86b3a52dd",
+    "count": 7480
   }
 }
