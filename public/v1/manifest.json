@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-05T20:04:37+0000",
-  "generatedAt": "2026-12-06T01:53:34.826Z",
+  "sourceUpdatedAt": "2026-12-06T20:05:18+0000",
+  "generatedAt": "2026-12-07T02:02:11.634Z",
   "cardCount": 7682,
   "sets": [
     {
@@ -425,9 +425,9 @@
       "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2",
       "abbreviation": "UEX03BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 108,
+      "cardCount": 106,
       "file": "sets/24393.json",
-      "hash": "9546898fc46e"
+      "hash": "9bc11948b3f2"
     },
     {
       "id": "24394",
@@ -452,9 +452,9 @@
       "name": "UE09BT: FULLMETAL ALCHEMIST",
       "abbreviation": "UE09BT",
       "releaseDate": "2025-07-25T00:00:00",
-      "cardCount": 148,
+      "cardCount": 149,
       "file": "sets/24065.json",
-      "hash": "a9743ece0656"
+      "hash": "f0fbf4bde4ac"
     },
     {
       "id": "24381",
@@ -542,9 +542,9 @@
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 152,
+      "cardCount": 153,
       "file": "sets/23954.json",
-      "hash": "6316baf96509"
+      "hash": "6834464b3f84"
     },
     {
       "id": "24312",
@@ -747,7 +747,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "5aa86b3a52dd",
-    "count": 7480
+    "hash": "cd1b817d343b",
+    "count": 7485
   }
 }
