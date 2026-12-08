@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-06T20:05:18+0000",
-  "generatedAt": "2026-12-07T02:02:11.634Z",
-  "cardCount": 7682,
+  "sourceUpdatedAt": "2026-12-07T20:06:16+0000",
+  "generatedAt": "2026-12-08T06:52:52.213Z",
+  "cardCount": 7681,
   "sets": [
     {
       "id": "24849",
@@ -641,9 +641,9 @@
       "name": "UE03BT: Jujutsu Kaisen",
       "abbreviation": "UE03BT",
       "releaseDate": "2024-11-22T00:00:00",
-      "cardCount": 138,
+      "cardCount": 137,
       "file": "sets/23526.json",
-      "hash": "edb355da34ec"
+      "hash": "3ca5f30096c9"
     },
     {
       "id": "23825",
@@ -747,7 +747,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "cd1b817d343b",
+    "hash": "f8a328fa1904",
     "count": 7485
   }
 }
