@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-07T20:06:16+0000",
-  "generatedAt": "2026-12-08T06:52:52.213Z",
-  "cardCount": 7681,
+  "sourceUpdatedAt": "2026-12-08T20:09:21+0000",
+  "generatedAt": "2026-12-09T05:00:22.251Z",
+  "cardCount": 7677,
   "sets": [
     {
       "id": "24849",
@@ -137,9 +137,9 @@
       "name": "UE20BT: That Time I Got Reincarnated as a Slime",
       "abbreviation": "UE20BT",
       "releaseDate": "2026-06-26T00:00:00",
-      "cardCount": 280,
+      "cardCount": 279,
       "file": "sets/24543.json",
-      "hash": "5edd6d45ea69"
+      "hash": "09caeb838f9c"
     },
     {
       "id": "24735",
@@ -326,9 +326,9 @@
       "name": "UE12BT: Kaiju No. 8",
       "abbreviation": "UE12BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 123,
+      "cardCount": 121,
       "file": "sets/24261.json",
-      "hash": "92a64f95f8a8"
+      "hash": "195503b9ac75"
     },
     {
       "id": "24262",
@@ -497,9 +497,9 @@
       "name": "UE08BT: Black Clover",
       "abbreviation": "UE08BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 141,
+      "cardCount": 140,
       "file": "sets/24015.json",
-      "hash": "6b0b0f8e94fc"
+      "hash": "ab9db61d6771"
     },
     {
       "id": "24016",
@@ -670,7 +670,7 @@
       "releaseDate": "2024-10-04T00:00:00",
       "cardCount": 140,
       "file": "sets/23522.json",
-      "hash": "48ffe14a08fa"
+      "hash": "1537f46a42e7"
     },
     {
       "id": "23521",
@@ -679,7 +679,7 @@
       "releaseDate": "2024-10-04T00:00:00",
       "cardCount": 147,
       "file": "sets/23521.json",
-      "hash": "c4fb03d1ccd0"
+      "hash": "b50d497fc93f"
     },
     {
       "id": "23753",
@@ -742,12 +742,12 @@
       "releaseDate": "2024-08-01T00:00:00",
       "cardCount": 375,
       "file": "sets/23739.json",
-      "hash": "fc262c64cf27"
+      "hash": "e1d63f100bfe"
     }
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "f8a328fa1904",
+    "hash": "30648e69bf3b",
     "count": 7485
   }
 }
