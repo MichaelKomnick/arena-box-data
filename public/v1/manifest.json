@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-08T20:09:21+0000",
-  "generatedAt": "2026-12-09T05:00:22.251Z",
-  "cardCount": 7677,
+  "sourceUpdatedAt": "2026-12-09T20:06:35+0000",
+  "generatedAt": "2026-12-10T09:00:08.056Z",
+  "cardCount": 7685,
   "sets": [
     {
       "id": "24849",
@@ -220,7 +220,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "741422468117"
+      "hash": "f2da8db13d85"
     },
     {
       "id": "24606",
@@ -238,7 +238,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 144,
       "file": "sets/24507.json",
-      "hash": "96569687c240"
+      "hash": "3500bd3de577"
     },
     {
       "id": "24508",
@@ -247,7 +247,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 27,
       "file": "sets/24508.json",
-      "hash": "e3dfe77b9b52"
+      "hash": "eaa0c8dcd819"
     },
     {
       "id": "24509",
@@ -265,7 +265,7 @@
       "releaseDate": "2026-01-23T00:00:00",
       "cardCount": 70,
       "file": "sets/24563.json",
-      "hash": "1179ad27d8b5"
+      "hash": "e6564dd35068"
     },
     {
       "id": "24564",
@@ -301,7 +301,7 @@
       "releaseDate": "2025-11-28T00:00:00",
       "cardCount": 185,
       "file": "sets/24328.json",
-      "hash": "d9206a1ebdad"
+      "hash": "6349a13b6aa9"
     },
     {
       "id": "24534",
@@ -310,7 +310,7 @@
       "releaseDate": "2025-11-21T00:00:00",
       "cardCount": 77,
       "file": "sets/24534.json",
-      "hash": "600df727f17c"
+      "hash": "1724e79cbe3e"
     },
     {
       "id": "24316",
@@ -328,16 +328,16 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 121,
       "file": "sets/24261.json",
-      "hash": "195503b9ac75"
+      "hash": "5bab208c9087"
     },
     {
       "id": "24262",
       "name": "UE13BT: Yu Yu Hakusho: Ghost Files",
       "abbreviation": "UE13BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 176,
+      "cardCount": 181,
       "file": "sets/24262.json",
-      "hash": "9dff9c5b80e7"
+      "hash": "92d049f1df83"
     },
     {
       "id": "24466",
@@ -355,7 +355,7 @@
       "releaseDate": "2025-10-24T00:00:00",
       "cardCount": 77,
       "file": "sets/24467.json",
-      "hash": "730ebea78ec9"
+      "hash": "608742d6a5ac"
     },
     {
       "id": "24255",
@@ -364,7 +364,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 145,
       "file": "sets/24255.json",
-      "hash": "c2013b2d881f"
+      "hash": "b4ed1f8df21e"
     },
     {
       "id": "24256",
@@ -409,7 +409,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 146,
       "file": "sets/24237.json",
-      "hash": "4c8f0d2cd3b1"
+      "hash": "9fe0fec8646f"
     },
     {
       "id": "24238",
@@ -418,7 +418,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 27,
       "file": "sets/24238.json",
-      "hash": "24bbe4b8533a"
+      "hash": "c27d9c417030"
     },
     {
       "id": "24393",
@@ -436,7 +436,7 @@
       "releaseDate": "2025-08-22T00:00:00",
       "cardCount": 72,
       "file": "sets/24394.json",
-      "hash": "1e0ae1a54e69"
+      "hash": "94c76370b202"
     },
     {
       "id": "24395",
@@ -454,7 +454,7 @@
       "releaseDate": "2025-07-25T00:00:00",
       "cardCount": 149,
       "file": "sets/24065.json",
-      "hash": "f0fbf4bde4ac"
+      "hash": "2fa2b0ebef21"
     },
     {
       "id": "24381",
@@ -472,16 +472,16 @@
       "releaseDate": "2025-07-18T00:00:00",
       "cardCount": 27,
       "file": "sets/24064.json",
-      "hash": "64d9efb93d40"
+      "hash": "1b13e9e21476"
     },
     {
       "id": "24020",
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 128,
+      "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "2e889acb3faf"
+      "hash": "c5d9aa2fa810"
     },
     {
       "id": "24360",
@@ -499,7 +499,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 140,
       "file": "sets/24015.json",
-      "hash": "ab9db61d6771"
+      "hash": "f6a6509db268"
     },
     {
       "id": "24016",
@@ -508,7 +508,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 27,
       "file": "sets/24016.json",
-      "hash": "6ff1046f255a"
+      "hash": "1732ef91888c"
     },
     {
       "id": "24014",
@@ -544,7 +544,7 @@
       "releaseDate": "2025-05-02T00:00:00",
       "cardCount": 153,
       "file": "sets/23954.json",
-      "hash": "6834464b3f84"
+      "hash": "d0b436f93f24"
     },
     {
       "id": "24312",
@@ -553,7 +553,7 @@
       "releaseDate": "2025-04-25T00:00:00",
       "cardCount": 72,
       "file": "sets/24312.json",
-      "hash": "82adafa6f330"
+      "hash": "6bf8122a68c0"
     },
     {
       "id": "23953",
@@ -571,7 +571,7 @@
       "releaseDate": "2025-03-07T00:00:00",
       "cardCount": 150,
       "file": "sets/23780.json",
-      "hash": "659e812d040b"
+      "hash": "cfb391a15485"
     },
     {
       "id": "24259",
@@ -598,7 +598,7 @@
       "releaseDate": "2025-01-24T00:00:00",
       "cardCount": 163,
       "file": "sets/23790.json",
-      "hash": "11dd82fe0425"
+      "hash": "a7d726c0fe69"
     },
     {
       "id": "23994",
@@ -616,7 +616,7 @@
       "releaseDate": "2025-01-17T00:00:00",
       "cardCount": 22,
       "file": "sets/23789.json",
-      "hash": "1723980b4405"
+      "hash": "f4a5f704e875"
     },
     {
       "id": "23757",
@@ -625,7 +625,7 @@
       "releaseDate": "2024-12-13T00:00:00",
       "cardCount": 150,
       "file": "sets/23757.json",
-      "hash": "cd2a48608d9d"
+      "hash": "d44072763180"
     },
     {
       "id": "23931",
@@ -634,16 +634,16 @@
       "releaseDate": "2024-12-13T00:00:00",
       "cardCount": 77,
       "file": "sets/23931.json",
-      "hash": "d6b0748b59bb"
+      "hash": "d1d706daf026"
     },
     {
       "id": "23526",
       "name": "UE03BT: Jujutsu Kaisen",
       "abbreviation": "UE03BT",
       "releaseDate": "2024-11-22T00:00:00",
-      "cardCount": 137,
+      "cardCount": 138,
       "file": "sets/23526.json",
-      "hash": "3ca5f30096c9"
+      "hash": "1cb4a8d34139"
     },
     {
       "id": "23825",
@@ -652,7 +652,7 @@
       "releaseDate": "2024-11-22T00:00:00",
       "cardCount": 72,
       "file": "sets/23825.json",
-      "hash": "0a244b2f30f1"
+      "hash": "d6af76ab7e03"
     },
     {
       "id": "23747",
@@ -661,16 +661,16 @@
       "releaseDate": "2024-11-22T00:00:00",
       "cardCount": 22,
       "file": "sets/23747.json",
-      "hash": "f723154679c7"
+      "hash": "5211538f2943"
     },
     {
       "id": "23522",
       "name": "UE01BT: BLEACH: Thousand-Year Blood War",
       "abbreviation": "UE01BT",
       "releaseDate": "2024-10-04T00:00:00",
-      "cardCount": 140,
+      "cardCount": 141,
       "file": "sets/23522.json",
-      "hash": "1537f46a42e7"
+      "hash": "1dcebbbadce5"
     },
     {
       "id": "23521",
@@ -679,7 +679,7 @@
       "releaseDate": "2024-10-04T00:00:00",
       "cardCount": 147,
       "file": "sets/23521.json",
-      "hash": "b50d497fc93f"
+      "hash": "2d0cac6d91c6"
     },
     {
       "id": "23753",
@@ -688,7 +688,7 @@
       "releaseDate": "2024-09-27T00:00:00",
       "cardCount": 71,
       "file": "sets/23753.json",
-      "hash": "15bde4524c8b"
+      "hash": "756e25c93d96"
     },
     {
       "id": "23523",
@@ -697,7 +697,7 @@
       "releaseDate": "2024-09-27T00:00:00",
       "cardCount": 23,
       "file": "sets/23523.json",
-      "hash": "2bbeef0203ca"
+      "hash": "8dff646b6e82"
     },
     {
       "id": "23754",
@@ -706,7 +706,7 @@
       "releaseDate": "2024-09-27T00:00:00",
       "cardCount": 75,
       "file": "sets/23754.json",
-      "hash": "c34629becb7a"
+      "hash": "3ece5c0c6de4"
     },
     {
       "id": "23524",
@@ -715,7 +715,7 @@
       "releaseDate": "2024-09-27T00:00:00",
       "cardCount": 23,
       "file": "sets/23524.json",
-      "hash": "95cfddac1851"
+      "hash": "b644e9a0bc30"
     },
     {
       "id": "23594",
@@ -747,7 +747,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "30648e69bf3b",
-    "count": 7485
+    "hash": "8ee6b3d31c7a",
+    "count": 7493
   }
 }
