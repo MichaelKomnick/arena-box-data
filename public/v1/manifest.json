@@ -2,18 +2,18 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-11T20:06:12+0000",
-  "generatedAt": "2026-12-12T10:44:19.941Z",
-  "cardCount": 7760,
+  "sourceUpdatedAt": "2026-12-12T20:06:23+0000",
+  "generatedAt": "2026-12-13T08:50:55.734Z",
+  "cardCount": 7768,
   "sets": [
     {
       "id": "24849",
       "name": "UE25BT: My Hero Academia Special Booster",
       "abbreviation": "UE25BT",
       "releaseDate": "2026-12-11T00:00:00",
-      "cardCount": 290,
+      "cardCount": 294,
       "file": "sets/24849.json",
-      "hash": "80add8de4c84"
+      "hash": "0339a1dc9f89"
     },
     {
       "id": "24974",
@@ -211,7 +211,7 @@
       "releaseDate": "2026-03-20T00:00:00",
       "cardCount": 130,
       "file": "sets/24511.json",
-      "hash": "76c1647ce107"
+      "hash": "3f3a37b642aa"
     },
     {
       "id": "24624",
@@ -220,7 +220,7 @@
       "releaseDate": "2026-03-20T00:00:00",
       "cardCount": 64,
       "file": "sets/24624.json",
-      "hash": "c86629c8c401"
+      "hash": "d02696df6914"
     },
     {
       "id": "24510",
@@ -229,7 +229,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "881cdc8a287b"
+      "hash": "0d924de95bce"
     },
     {
       "id": "24606",
@@ -238,7 +238,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 62,
       "file": "sets/24606.json",
-      "hash": "bca41e84eaa6"
+      "hash": "00d4b12868b9"
     },
     {
       "id": "24507",
@@ -247,7 +247,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 144,
       "file": "sets/24507.json",
-      "hash": "19b21f043d5c"
+      "hash": "781d1ba88380"
     },
     {
       "id": "24508",
@@ -256,7 +256,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 27,
       "file": "sets/24508.json",
-      "hash": "3f9a080a9197"
+      "hash": "d0d69640c700"
     },
     {
       "id": "24509",
@@ -335,9 +335,9 @@
       "name": "UE12BT: Kaiju No. 8",
       "abbreviation": "UE12BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 121,
+      "cardCount": 123,
       "file": "sets/24261.json",
-      "hash": "54de163638a7"
+      "hash": "995e30c368fe"
     },
     {
       "id": "24262",
@@ -346,7 +346,7 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 181,
       "file": "sets/24262.json",
-      "hash": "00d63201b69d"
+      "hash": "230e5a1842d0"
     },
     {
       "id": "24466",
@@ -373,7 +373,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 145,
       "file": "sets/24255.json",
-      "hash": "1658a12548fd"
+      "hash": "a6c7527ef4b7"
     },
     {
       "id": "24256",
@@ -418,7 +418,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 146,
       "file": "sets/24237.json",
-      "hash": "4e2093b51520"
+      "hash": "e72ad40cb8f9"
     },
     {
       "id": "24238",
@@ -427,7 +427,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 27,
       "file": "sets/24238.json",
-      "hash": "57d803b612d7"
+      "hash": "9b1bc75ef39e"
     },
     {
       "id": "24393",
@@ -436,7 +436,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 106,
       "file": "sets/24393.json",
-      "hash": "247f58842d87"
+      "hash": "bf626522982a"
     },
     {
       "id": "24394",
@@ -454,7 +454,7 @@
       "releaseDate": "2025-08-22T00:00:00",
       "cardCount": 55,
       "file": "sets/24395.json",
-      "hash": "5ce34e938eda"
+      "hash": "b73007410f6f"
     },
     {
       "id": "24065",
@@ -463,7 +463,7 @@
       "releaseDate": "2025-07-25T00:00:00",
       "cardCount": 149,
       "file": "sets/24065.json",
-      "hash": "81f04484ce49"
+      "hash": "21139557342a"
     },
     {
       "id": "24381",
@@ -490,7 +490,7 @@
       "releaseDate": "2025-06-27T00:00:00",
       "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "ae9290a78291"
+      "hash": "df2ad183a14b"
     },
     {
       "id": "24360",
@@ -499,16 +499,16 @@
       "releaseDate": "2025-06-20T00:00:00",
       "cardCount": 61,
       "file": "sets/24360.json",
-      "hash": "7536feac857c"
+      "hash": "b312355d72ae"
     },
     {
       "id": "24015",
       "name": "UE08BT: Black Clover",
       "abbreviation": "UE08BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 140,
+      "cardCount": 141,
       "file": "sets/24015.json",
-      "hash": "1df2fccc5f96"
+      "hash": "b03cb7c46c43"
     },
     {
       "id": "24016",
@@ -517,7 +517,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 27,
       "file": "sets/24016.json",
-      "hash": "7ec6d88c5a19"
+      "hash": "62f31a9c5ab0"
     },
     {
       "id": "24014",
@@ -526,7 +526,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 106,
       "file": "sets/24014.json",
-      "hash": "0caa5429eaf5"
+      "hash": "5dbd3a0a54e1"
     },
     {
       "id": "24322",
@@ -535,7 +535,7 @@
       "releaseDate": "2025-05-23T00:00:00",
       "cardCount": 71,
       "file": "sets/24322.json",
-      "hash": "29c2c7037ca4"
+      "hash": "fd9b7d246d87"
     },
     {
       "id": "24323",
@@ -544,7 +544,7 @@
       "releaseDate": "2025-05-23T00:00:00",
       "cardCount": 55,
       "file": "sets/24323.json",
-      "hash": "612846570eb4"
+      "hash": "77b5ab8b9921"
     },
     {
       "id": "23954",
@@ -553,7 +553,7 @@
       "releaseDate": "2025-05-02T00:00:00",
       "cardCount": 153,
       "file": "sets/23954.json",
-      "hash": "4de35ea7ce57"
+      "hash": "bd4e989c5749"
     },
     {
       "id": "24312",
@@ -580,7 +580,7 @@
       "releaseDate": "2025-03-07T00:00:00",
       "cardCount": 150,
       "file": "sets/23780.json",
-      "hash": "ca806d01fdbf"
+      "hash": "7290e45f3348"
     },
     {
       "id": "24259",
@@ -589,7 +589,7 @@
       "releaseDate": "2025-02-28T00:00:00",
       "cardCount": 72,
       "file": "sets/24259.json",
-      "hash": "73842eae6e25"
+      "hash": "461afd91c99a"
     },
     {
       "id": "23781",
@@ -598,7 +598,7 @@
       "releaseDate": "2025-02-28T00:00:00",
       "cardCount": 22,
       "file": "sets/23781.json",
-      "hash": "9df735d602cb"
+      "hash": "10d74908172b"
     },
     {
       "id": "23790",
@@ -607,7 +607,7 @@
       "releaseDate": "2025-01-24T00:00:00",
       "cardCount": 163,
       "file": "sets/23790.json",
-      "hash": "e17446320a98"
+      "hash": "f4beda1da7d4"
     },
     {
       "id": "23994",
@@ -616,7 +616,7 @@
       "releaseDate": "2025-01-17T00:00:00",
       "cardCount": 78,
       "file": "sets/23994.json",
-      "hash": "a4ad44d886f5"
+      "hash": "1326ab1d1e49"
     },
     {
       "id": "23789",
@@ -643,7 +643,7 @@
       "releaseDate": "2024-12-13T00:00:00",
       "cardCount": 77,
       "file": "sets/23931.json",
-      "hash": "8677196125ba"
+      "hash": "dba118cc0eed"
     },
     {
       "id": "23526",
@@ -652,7 +652,7 @@
       "releaseDate": "2024-11-22T00:00:00",
       "cardCount": 138,
       "file": "sets/23526.json",
-      "hash": "ee5ce8263980"
+      "hash": "814867cbdb03"
     },
     {
       "id": "23825",
@@ -670,16 +670,16 @@
       "releaseDate": "2024-11-22T00:00:00",
       "cardCount": 22,
       "file": "sets/23747.json",
-      "hash": "81651c916c55"
+      "hash": "32a8a0d1ad9f"
     },
     {
       "id": "23522",
       "name": "UE01BT: BLEACH: Thousand-Year Blood War",
       "abbreviation": "UE01BT",
       "releaseDate": "2024-10-04T00:00:00",
-      "cardCount": 140,
+      "cardCount": 141,
       "file": "sets/23522.json",
-      "hash": "7267b7cbf588"
+      "hash": "1b242b2173a4"
     },
     {
       "id": "23521",
@@ -688,7 +688,7 @@
       "releaseDate": "2024-10-04T00:00:00",
       "cardCount": 147,
       "file": "sets/23521.json",
-      "hash": "930a83627505"
+      "hash": "6b759192e3bb"
     },
     {
       "id": "23753",
@@ -742,7 +742,7 @@
       "releaseDate": "2024-08-23T00:00:00",
       "cardCount": 21,
       "file": "sets/23595.json",
-      "hash": "2ce91d7ccd3b"
+      "hash": "2dcfa134d3cf"
     },
     {
       "id": "23739",
@@ -751,12 +751,12 @@
       "releaseDate": "2024-08-01T00:00:00",
       "cardCount": 375,
       "file": "sets/23739.json",
-      "hash": "e1d63f100bfe"
+      "hash": "4bd019f5e91a"
     }
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "0d73e35316f7",
-    "count": 7560
+    "hash": "fed03eaeb8c9",
+    "count": 7587
   }
 }
