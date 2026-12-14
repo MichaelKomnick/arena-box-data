@@ -153,7 +153,7 @@ The job creates the Pages project on its first deploy. The deploy steps are skip
 - `CLOUDFLARE_ACCOUNT_ID`
 - `CLOUDFLARE_API_TOKEN`: a token with the **Cloudflare Pages: Edit** permission.
 
-The Pages project is named `arena-box-data`, so the files are served at `https://arena-box-data.pages.dev/v1/manifest.json` until a custom domain is added.
+The Pages project is named `arena-box-data`. The app reads the files from its custom domain, `https://arenabox-data.michaelkomnick.dev/v1/manifest.json`; the project's own address, `https://arena-box-data.pages.dev`, serves the same files for installs from before the custom domain, until 1.0.
 
 ## License
 
