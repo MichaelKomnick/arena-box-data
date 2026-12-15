@@ -2,18 +2,18 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-13T20:06:24+0000",
-  "generatedAt": "2026-12-14T09:06:27.401Z",
-  "cardCount": 7760,
+  "sourceUpdatedAt": "2026-12-14T20:06:31+0000",
+  "generatedAt": "2026-12-15T15:04:29.746Z",
+  "cardCount": 7783,
   "sets": [
     {
       "id": "24849",
       "name": "UE25BT: My Hero Academia Special Booster",
       "abbreviation": "UE25BT",
       "releaseDate": "2026-12-11T00:00:00",
-      "cardCount": 293,
+      "cardCount": 310,
       "file": "sets/24849.json",
-      "hash": "235f4a469efd"
+      "hash": "f71a985dd278"
     },
     {
       "id": "24974",
@@ -220,7 +220,7 @@
       "releaseDate": "2026-03-20T00:00:00",
       "cardCount": 64,
       "file": "sets/24624.json",
-      "hash": "d02696df6914"
+      "hash": "902b98b224ba"
     },
     {
       "id": "24510",
@@ -247,7 +247,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 144,
       "file": "sets/24507.json",
-      "hash": "c23066e7aed7"
+      "hash": "13d5f53aaa33"
     },
     {
       "id": "24508",
@@ -256,7 +256,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 27,
       "file": "sets/24508.json",
-      "hash": "d0d69640c700"
+      "hash": "be6dd66cabcb"
     },
     {
       "id": "24509",
@@ -265,7 +265,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 122,
       "file": "sets/24509.json",
-      "hash": "81373eac6600"
+      "hash": "ba3e7c14f83e"
     },
     {
       "id": "24563",
@@ -292,7 +292,7 @@
       "releaseDate": "2025-12-12T00:00:00",
       "cardCount": 117,
       "file": "sets/24329.json",
-      "hash": "03aba0df4e42"
+      "hash": "fe09fbaa96aa"
     },
     {
       "id": "24548",
@@ -308,9 +308,9 @@
       "name": "UE14BT: GODDESS OF VICTORY: NIKKE",
       "abbreviation": "UE14BT",
       "releaseDate": "2025-11-28T00:00:00",
-      "cardCount": 185,
+      "cardCount": 184,
       "file": "sets/24328.json",
-      "hash": "3b447451f531"
+      "hash": "e4c98c2676e8"
     },
     {
       "id": "24534",
@@ -335,9 +335,9 @@
       "name": "UE12BT: Kaiju No. 8",
       "abbreviation": "UE12BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 121,
+      "cardCount": 123,
       "file": "sets/24261.json",
-      "hash": "8cf1a39cbf8c"
+      "hash": "bb0aa3e7f5d0"
     },
     {
       "id": "24262",
@@ -346,7 +346,7 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 181,
       "file": "sets/24262.json",
-      "hash": "c20fc08fc80e"
+      "hash": "07f0ffc475ac"
     },
     {
       "id": "24466",
@@ -373,7 +373,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 145,
       "file": "sets/24255.json",
-      "hash": "331d4b6600e6"
+      "hash": "a8fa912154b5"
     },
     {
       "id": "24256",
@@ -382,7 +382,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 27,
       "file": "sets/24256.json",
-      "hash": "8c9f12413295"
+      "hash": "06a3e249a5a5"
     },
     {
       "id": "24254",
@@ -391,7 +391,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "b101b8e1085f"
+      "hash": "88741d4c63f0"
     },
     {
       "id": "24454",
@@ -400,7 +400,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 72,
       "file": "sets/24454.json",
-      "hash": "0ed1067910fb"
+      "hash": "d79f47ace705"
     },
     {
       "id": "24434",
@@ -416,9 +416,9 @@
       "name": "UE10BT: Attack on Titan",
       "abbreviation": "UE10BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 146,
+      "cardCount": 147,
       "file": "sets/24237.json",
-      "hash": "e72ad40cb8f9"
+      "hash": "87a3c5cac130"
     },
     {
       "id": "24238",
@@ -436,7 +436,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 106,
       "file": "sets/24393.json",
-      "hash": "26f295a0d8bf"
+      "hash": "2e7f8ade295f"
     },
     {
       "id": "24394",
@@ -463,7 +463,7 @@
       "releaseDate": "2025-07-25T00:00:00",
       "cardCount": 149,
       "file": "sets/24065.json",
-      "hash": "de586cec2218"
+      "hash": "ed39f7fe5b90"
     },
     {
       "id": "24381",
@@ -488,9 +488,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 128,
+      "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "df2ad183a14b"
+      "hash": "9fe71c2f8393"
     },
     {
       "id": "24360",
@@ -526,7 +526,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 105,
       "file": "sets/24014.json",
-      "hash": "0ccb22fc3fa7"
+      "hash": "8f642168c157"
     },
     {
       "id": "24322",
@@ -551,9 +551,9 @@
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 153,
+      "cardCount": 152,
       "file": "sets/23954.json",
-      "hash": "bd4e989c5749"
+      "hash": "6c53e0c29094"
     },
     {
       "id": "24312",
@@ -580,7 +580,7 @@
       "releaseDate": "2025-03-07T00:00:00",
       "cardCount": 150,
       "file": "sets/23780.json",
-      "hash": "4b8143fdcbd7"
+      "hash": "491a1ef597b6"
     },
     {
       "id": "24259",
@@ -607,7 +607,7 @@
       "releaseDate": "2025-01-24T00:00:00",
       "cardCount": 163,
       "file": "sets/23790.json",
-      "hash": "f4beda1da7d4"
+      "hash": "6d965a2219db"
     },
     {
       "id": "23994",
@@ -643,7 +643,7 @@
       "releaseDate": "2024-12-13T00:00:00",
       "cardCount": 77,
       "file": "sets/23931.json",
-      "hash": "dba118cc0eed"
+      "hash": "06a6ba57ff2c"
     },
     {
       "id": "23526",
@@ -688,7 +688,7 @@
       "releaseDate": "2024-10-04T00:00:00",
       "cardCount": 147,
       "file": "sets/23521.json",
-      "hash": "14503de99b0f"
+      "hash": "7026c61a39fa"
     },
     {
       "id": "23753",
@@ -749,14 +749,14 @@
       "name": "Union Arena Promotion Cards",
       "abbreviation": "UEPR",
       "releaseDate": "2024-08-01T00:00:00",
-      "cardCount": 375,
+      "cardCount": 379,
       "file": "sets/23739.json",
-      "hash": "4bd019f5e91a"
+      "hash": "36b463d12938"
     }
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "da4159b56243",
-    "count": 7611
+    "hash": "b1c9f20d09fe",
+    "count": 7649
   }
 }

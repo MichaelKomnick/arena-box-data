@@ -4,9 +4,10 @@ To settle a card, look at its picture and add a line to [fixes/details.txt](http
 
 Details: `type` (Character, Event or Site), `energy` (cost, in the frame), `ap` (ACTION N), `bp` (like 3000, 3000+ or 3000-), `generated` (energy letters for the circles at the bottom right, with + for the ⊕, like PP or U+: P Purple, R Red, U Blue, G Green, Y Yellow), `activation` (its color, like Blue), `trigger` (its trigger text, or none).
 
-**2 cards:**
+**3 cards:**
 
 | Card | Name | Type | What to check | Picture |
 | --- | --- | --- | --- | --- |
+| BLC-2-016 | Ichigo Kurosaki (016) (Box Topper Foil) | Character | **energy**: the data says 0, the picture of Ichigo Kurosaki (Winner) [UEPR] shows 6 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/629794_in_1000x1000.jpg) |
 | MHA-2-026 | Izuku Midoriya (026) | Character | **energy**: the data says 8, the picture of Izuku Midoriya (026) (SR***) [UE25BT] shows 3 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/735694_in_1000x1000.jpg) |
-| REZ-1-083 | Emilia (083) | Character | **energy**: the data says 0, the picture of Emilia (083) (C*) [UE24BT] shows 6 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/715403_in_1000x1000.jpg) |
+| MHA-3-006 | Izuku Midoriya (006) | Character | **energy**: the data says 0, the picture of Izuku Midoriya (006) (R*) [UE25BT] shows 6 (kept the data) | [picture](https://tcgplayer-cdn.tcgplayer.com/product/735764_in_1000x1000.jpg) |
