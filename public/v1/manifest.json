@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-14T20:06:31+0000",
-  "generatedAt": "2026-12-15T15:04:29.746Z",
+  "sourceUpdatedAt": "2026-12-15T20:10:36+0000",
+  "generatedAt": "2026-12-16T09:19:38.548Z",
   "cardCount": 7783,
   "sets": [
     {
@@ -29,9 +29,9 @@
       "name": "UEX08BT: BLEACH: Thousand-Year Blood War Vol.3",
       "abbreviation": "UEX08BT",
       "releaseDate": "2026-11-13T00:00:00",
-      "cardCount": 131,
+      "cardCount": 130,
       "file": "sets/24787.json",
-      "hash": "4c25e1ec04b7"
+      "hash": "5039044287b8"
     },
     {
       "id": "24786",
@@ -146,9 +146,9 @@
       "name": "UE20BT: That Time I Got Reincarnated as a Slime",
       "abbreviation": "UE20BT",
       "releaseDate": "2026-06-26T00:00:00",
-      "cardCount": 278,
+      "cardCount": 279,
       "file": "sets/24543.json",
-      "hash": "bbb8f2798f54"
+      "hash": "dca6d71ddd03"
     },
     {
       "id": "24735",
@@ -211,7 +211,7 @@
       "releaseDate": "2026-03-20T00:00:00",
       "cardCount": 129,
       "file": "sets/24511.json",
-      "hash": "6a59a67f10a6"
+      "hash": "a70ca46c7d11"
     },
     {
       "id": "24624",
@@ -220,7 +220,7 @@
       "releaseDate": "2026-03-20T00:00:00",
       "cardCount": 64,
       "file": "sets/24624.json",
-      "hash": "902b98b224ba"
+      "hash": "b1ee020e2d06"
     },
     {
       "id": "24510",
@@ -229,7 +229,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "61538731cac7"
+      "hash": "ffcafd982856"
     },
     {
       "id": "24606",
@@ -238,7 +238,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 62,
       "file": "sets/24606.json",
-      "hash": "00d4b12868b9"
+      "hash": "fb60841068ef"
     },
     {
       "id": "24507",
@@ -265,7 +265,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 122,
       "file": "sets/24509.json",
-      "hash": "ba3e7c14f83e"
+      "hash": "fd84231df573"
     },
     {
       "id": "24563",
@@ -292,7 +292,7 @@
       "releaseDate": "2025-12-12T00:00:00",
       "cardCount": 117,
       "file": "sets/24329.json",
-      "hash": "fe09fbaa96aa"
+      "hash": "efd342bd0fcd"
     },
     {
       "id": "24548",
@@ -301,16 +301,16 @@
       "releaseDate": "2025-12-05T00:00:00",
       "cardCount": 55,
       "file": "sets/24548.json",
-      "hash": "da1056a58768"
+      "hash": "187ae969ac44"
     },
     {
       "id": "24328",
       "name": "UE14BT: GODDESS OF VICTORY: NIKKE",
       "abbreviation": "UE14BT",
       "releaseDate": "2025-11-28T00:00:00",
-      "cardCount": 184,
+      "cardCount": 183,
       "file": "sets/24328.json",
-      "hash": "e4c98c2676e8"
+      "hash": "20115871d953"
     },
     {
       "id": "24534",
@@ -337,7 +337,7 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 123,
       "file": "sets/24261.json",
-      "hash": "bb0aa3e7f5d0"
+      "hash": "77728d70dc6f"
     },
     {
       "id": "24262",
@@ -346,7 +346,7 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 181,
       "file": "sets/24262.json",
-      "hash": "07f0ffc475ac"
+      "hash": "e8a2b429f192"
     },
     {
       "id": "24466",
@@ -391,7 +391,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "88741d4c63f0"
+      "hash": "a5bc4528964a"
     },
     {
       "id": "24454",
@@ -400,7 +400,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 72,
       "file": "sets/24454.json",
-      "hash": "d79f47ace705"
+      "hash": "4b1c10eab8a7"
     },
     {
       "id": "24434",
@@ -409,7 +409,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 55,
       "file": "sets/24434.json",
-      "hash": "5c68156b4c49"
+      "hash": "85fb0eab4336"
     },
     {
       "id": "24237",
@@ -436,7 +436,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 106,
       "file": "sets/24393.json",
-      "hash": "2e7f8ade295f"
+      "hash": "c9092e04215d"
     },
     {
       "id": "24394",
@@ -454,7 +454,7 @@
       "releaseDate": "2025-08-22T00:00:00",
       "cardCount": 55,
       "file": "sets/24395.json",
-      "hash": "b73007410f6f"
+      "hash": "2932ccfc945a"
     },
     {
       "id": "24065",
@@ -488,9 +488,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 129,
+      "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "9fe71c2f8393"
+      "hash": "d78fc4fba4e9"
     },
     {
       "id": "24360",
@@ -499,7 +499,7 @@
       "releaseDate": "2025-06-20T00:00:00",
       "cardCount": 61,
       "file": "sets/24360.json",
-      "hash": "b312355d72ae"
+      "hash": "bebc140021e6"
     },
     {
       "id": "24015",
@@ -508,7 +508,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 141,
       "file": "sets/24015.json",
-      "hash": "84a3726f3959"
+      "hash": "a48235bbaa79"
     },
     {
       "id": "24016",
@@ -551,9 +551,9 @@
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 152,
+      "cardCount": 153,
       "file": "sets/23954.json",
-      "hash": "6c53e0c29094"
+      "hash": "f5a5ebea1ee2"
     },
     {
       "id": "24312",
@@ -562,7 +562,7 @@
       "releaseDate": "2025-04-25T00:00:00",
       "cardCount": 72,
       "file": "sets/24312.json",
-      "hash": "6652f26d41d0"
+      "hash": "4b75e2bd54a0"
     },
     {
       "id": "23953",
@@ -580,7 +580,7 @@
       "releaseDate": "2025-03-07T00:00:00",
       "cardCount": 150,
       "file": "sets/23780.json",
-      "hash": "491a1ef597b6"
+      "hash": "c7180eb095c4"
     },
     {
       "id": "24259",
@@ -634,7 +634,7 @@
       "releaseDate": "2024-12-13T00:00:00",
       "cardCount": 150,
       "file": "sets/23757.json",
-      "hash": "d89d93987425"
+      "hash": "33485bdcaa26"
     },
     {
       "id": "23931",
@@ -670,16 +670,16 @@
       "releaseDate": "2024-11-22T00:00:00",
       "cardCount": 22,
       "file": "sets/23747.json",
-      "hash": "32a8a0d1ad9f"
+      "hash": "505f96f09f09"
     },
     {
       "id": "23522",
       "name": "UE01BT: BLEACH: Thousand-Year Blood War",
       "abbreviation": "UE01BT",
       "releaseDate": "2024-10-04T00:00:00",
-      "cardCount": 140,
+      "cardCount": 141,
       "file": "sets/23522.json",
-      "hash": "7267b7cbf588"
+      "hash": "1b242b2173a4"
     },
     {
       "id": "23521",
@@ -715,7 +715,7 @@
       "releaseDate": "2024-09-27T00:00:00",
       "cardCount": 75,
       "file": "sets/23754.json",
-      "hash": "b45ce4c2a779"
+      "hash": "98baa3183cec"
     },
     {
       "id": "23524",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "b1c9f20d09fe",
-    "count": 7649
+    "hash": "766e32d0d25e",
+    "count": 7651
   }
 }
