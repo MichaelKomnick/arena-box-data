@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-15T20:10:36+0000",
-  "generatedAt": "2026-12-16T09:19:38.548Z",
-  "cardCount": 7783,
+  "sourceUpdatedAt": "2026-12-16T20:06:25+0000",
+  "generatedAt": "2026-12-17T01:34:15.904Z",
+  "cardCount": 7781,
   "sets": [
     {
       "id": "24849",
@@ -220,7 +220,7 @@
       "releaseDate": "2026-03-20T00:00:00",
       "cardCount": 64,
       "file": "sets/24624.json",
-      "hash": "b1ee020e2d06"
+      "hash": "2bc277507927"
     },
     {
       "id": "24510",
@@ -229,7 +229,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "ffcafd982856"
+      "hash": "72f027a1c6ef"
     },
     {
       "id": "24606",
@@ -265,7 +265,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 122,
       "file": "sets/24509.json",
-      "hash": "fd84231df573"
+      "hash": "a7c34f457b6c"
     },
     {
       "id": "24563",
@@ -274,7 +274,7 @@
       "releaseDate": "2026-01-23T00:00:00",
       "cardCount": 70,
       "file": "sets/24563.json",
-      "hash": "8d1756f22c06"
+      "hash": "f5bc9d26dfb5"
     },
     {
       "id": "24564",
@@ -283,7 +283,7 @@
       "releaseDate": "2026-01-23T00:00:00",
       "cardCount": 55,
       "file": "sets/24564.json",
-      "hash": "60926d8fe958"
+      "hash": "4537ddf031fe"
     },
     {
       "id": "24329",
@@ -292,7 +292,7 @@
       "releaseDate": "2025-12-12T00:00:00",
       "cardCount": 117,
       "file": "sets/24329.json",
-      "hash": "efd342bd0fcd"
+      "hash": "5cbc088bb742"
     },
     {
       "id": "24548",
@@ -335,9 +335,9 @@
       "name": "UE12BT: Kaiju No. 8",
       "abbreviation": "UE12BT",
       "releaseDate": "2025-10-31T00:00:00",
-      "cardCount": 123,
+      "cardCount": 121,
       "file": "sets/24261.json",
-      "hash": "77728d70dc6f"
+      "hash": "b7fede244df8"
     },
     {
       "id": "24262",
@@ -346,7 +346,7 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 181,
       "file": "sets/24262.json",
-      "hash": "e8a2b429f192"
+      "hash": "66bfdd283b3b"
     },
     {
       "id": "24466",
@@ -373,7 +373,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 145,
       "file": "sets/24255.json",
-      "hash": "a8fa912154b5"
+      "hash": "ccc042021fbc"
     },
     {
       "id": "24256",
@@ -391,7 +391,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "a5bc4528964a"
+      "hash": "968855777143"
     },
     {
       "id": "24454",
@@ -409,7 +409,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 55,
       "file": "sets/24434.json",
-      "hash": "85fb0eab4336"
+      "hash": "b40655510d7a"
     },
     {
       "id": "24237",
@@ -418,7 +418,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 147,
       "file": "sets/24237.json",
-      "hash": "87a3c5cac130"
+      "hash": "3cf933dabd71"
     },
     {
       "id": "24238",
@@ -434,9 +434,9 @@
       "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2",
       "abbreviation": "UEX03BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 106,
+      "cardCount": 107,
       "file": "sets/24393.json",
-      "hash": "c9092e04215d"
+      "hash": "a404eeb060ff"
     },
     {
       "id": "24394",
@@ -445,7 +445,7 @@
       "releaseDate": "2025-08-22T00:00:00",
       "cardCount": 72,
       "file": "sets/24394.json",
-      "hash": "64e7dab62776"
+      "hash": "bd260538e834"
     },
     {
       "id": "24395",
@@ -472,7 +472,7 @@
       "releaseDate": "2025-07-18T00:00:00",
       "cardCount": 72,
       "file": "sets/24381.json",
-      "hash": "7542e85040c2"
+      "hash": "aac57797b862"
     },
     {
       "id": "24064",
@@ -490,7 +490,7 @@
       "releaseDate": "2025-06-27T00:00:00",
       "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "d78fc4fba4e9"
+      "hash": "b2a6b12559b6"
     },
     {
       "id": "24360",
@@ -508,7 +508,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 141,
       "file": "sets/24015.json",
-      "hash": "a48235bbaa79"
+      "hash": "0056995a6051"
     },
     {
       "id": "24016",
@@ -535,7 +535,7 @@
       "releaseDate": "2025-05-23T00:00:00",
       "cardCount": 71,
       "file": "sets/24322.json",
-      "hash": "fd9b7d246d87"
+      "hash": "fd8278bd25c3"
     },
     {
       "id": "24323",
@@ -544,16 +544,16 @@
       "releaseDate": "2025-05-23T00:00:00",
       "cardCount": 55,
       "file": "sets/24323.json",
-      "hash": "77b5ab8b9921"
+      "hash": "c9d85198b699"
     },
     {
       "id": "23954",
       "name": "UE07BT: Sword Art Online",
       "abbreviation": "UE07BT",
       "releaseDate": "2025-05-02T00:00:00",
-      "cardCount": 153,
+      "cardCount": 152,
       "file": "sets/23954.json",
-      "hash": "f5a5ebea1ee2"
+      "hash": "eb17f8f0e4c9"
     },
     {
       "id": "24312",
@@ -562,7 +562,7 @@
       "releaseDate": "2025-04-25T00:00:00",
       "cardCount": 72,
       "file": "sets/24312.json",
-      "hash": "4b75e2bd54a0"
+      "hash": "ba8e81028aa3"
     },
     {
       "id": "23953",
@@ -607,7 +607,7 @@
       "releaseDate": "2025-01-24T00:00:00",
       "cardCount": 163,
       "file": "sets/23790.json",
-      "hash": "6d965a2219db"
+      "hash": "9feec543b1e5"
     },
     {
       "id": "23994",
@@ -616,7 +616,7 @@
       "releaseDate": "2025-01-17T00:00:00",
       "cardCount": 78,
       "file": "sets/23994.json",
-      "hash": "5439fef26198"
+      "hash": "d505554ad3e4"
     },
     {
       "id": "23789",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "766e32d0d25e",
-    "count": 7651
+    "hash": "a8bf71ac503f",
+    "count": 7660
   }
 }
