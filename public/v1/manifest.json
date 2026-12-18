@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-17T20:04:39+0000",
-  "generatedAt": "2026-12-17T23:46:38.547Z",
-  "cardCount": 7780,
+  "sourceUpdatedAt": "2026-12-18T20:04:47+0000",
+  "generatedAt": "2026-12-18T23:48:53.980Z",
+  "cardCount": 7779,
   "sets": [
     {
       "id": "24849",
@@ -265,7 +265,7 @@
       "releaseDate": "2026-01-30T00:00:00",
       "cardCount": 122,
       "file": "sets/24509.json",
-      "hash": "7a7daddef4dd"
+      "hash": "ecc7ecdc41ad"
     },
     {
       "id": "24563",
@@ -292,7 +292,7 @@
       "releaseDate": "2025-12-12T00:00:00",
       "cardCount": 117,
       "file": "sets/24329.json",
-      "hash": "85e747981532"
+      "hash": "7b6c36680646"
     },
     {
       "id": "24548",
@@ -301,7 +301,7 @@
       "releaseDate": "2025-12-05T00:00:00",
       "cardCount": 55,
       "file": "sets/24548.json",
-      "hash": "187ae969ac44"
+      "hash": "0a968441e140"
     },
     {
       "id": "24328",
@@ -391,7 +391,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "8ba1aa169f79"
+      "hash": "1a8884a324eb"
     },
     {
       "id": "24454",
@@ -416,9 +416,9 @@
       "name": "UE10BT: Attack on Titan",
       "abbreviation": "UE10BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 147,
+      "cardCount": 146,
       "file": "sets/24237.json",
-      "hash": "3cf933dabd71"
+      "hash": "6635bb3833b6"
     },
     {
       "id": "24238",
@@ -508,7 +508,7 @@
       "releaseDate": "2025-05-30T00:00:00",
       "cardCount": 141,
       "file": "sets/24015.json",
-      "hash": "0056995a6051"
+      "hash": "102bfbe19d59"
     },
     {
       "id": "24016",
@@ -625,7 +625,7 @@
       "releaseDate": "2025-01-17T00:00:00",
       "cardCount": 22,
       "file": "sets/23789.json",
-      "hash": "9e98005ee168"
+      "hash": "380bc0a3f74c"
     },
     {
       "id": "23757",
@@ -688,7 +688,7 @@
       "releaseDate": "2024-10-04T00:00:00",
       "cardCount": 147,
       "file": "sets/23521.json",
-      "hash": "7026c61a39fa"
+      "hash": "9a862ab223f9"
     },
     {
       "id": "23753",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "6640d6be2754",
-    "count": 7659
+    "hash": "5270527d10d6",
+    "count": 7651
   }
 }
