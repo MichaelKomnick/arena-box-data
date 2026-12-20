@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-19T20:06:21+0000",
-  "generatedAt": "2026-12-19T23:17:47.525Z",
-  "cardCount": 7778,
+  "sourceUpdatedAt": "2026-12-20T20:05:43+0000",
+  "generatedAt": "2026-12-20T23:48:32.346Z",
+  "cardCount": 7779,
   "sets": [
     {
       "id": "24849",
@@ -238,7 +238,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 62,
       "file": "sets/24606.json",
-      "hash": "fb60841068ef"
+      "hash": "f0ce73b66708"
     },
     {
       "id": "24507",
@@ -301,7 +301,7 @@
       "releaseDate": "2025-12-05T00:00:00",
       "cardCount": 55,
       "file": "sets/24548.json",
-      "hash": "0a968441e140"
+      "hash": "d0b256be0a5e"
     },
     {
       "id": "24328",
@@ -391,7 +391,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "f1db39f39dfc"
+      "hash": "497fb94657d8"
     },
     {
       "id": "24454",
@@ -400,7 +400,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 72,
       "file": "sets/24454.json",
-      "hash": "dd3452e116c3"
+      "hash": "1e7a8a0bf3e9"
     },
     {
       "id": "24434",
@@ -409,7 +409,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 55,
       "file": "sets/24434.json",
-      "hash": "4f45aad4a376"
+      "hash": "e7c829deb9a8"
     },
     {
       "id": "24237",
@@ -436,7 +436,7 @@
       "releaseDate": "2025-08-29T00:00:00",
       "cardCount": 106,
       "file": "sets/24393.json",
-      "hash": "9ae6ff5db5c6"
+      "hash": "a84e7a15fbb9"
     },
     {
       "id": "24394",
@@ -488,9 +488,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 128,
+      "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "071df539b74b"
+      "hash": "faf6243c91a4"
     },
     {
       "id": "24360",
@@ -553,7 +553,7 @@
       "releaseDate": "2025-05-02T00:00:00",
       "cardCount": 152,
       "file": "sets/23954.json",
-      "hash": "eb17f8f0e4c9"
+      "hash": "6d52d4f37ee6"
     },
     {
       "id": "24312",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "d00e0f692fc6",
-    "count": 7646
+    "hash": "b62d4f04f37d",
+    "count": 7642
   }
 }
