@@ -1,6 +1,8 @@
 # arena-box-data
 
-The Union Arena card catalog behind the [ArenaBox](https://github.com/MichaelKomnick/arena-box) app.
+The Union Arena card catalog behind the [ArenaBox](https://github.com/MichaelKomnick/arena-box) app. The app's website is [arenabox.michaelkomnick.me](https://arenabox.michaelkomnick.me).
+
+**The ArenaBox beta is public:** anyone can join on TestFlight, up to 100 people, and everyone in it gets a free ArenaBox Pro code when the app launches. [Get the beta on TestFlight](https://testflight.apple.com/join/VcuyNvYm).
 
 A GitHub Actions job runs daily at 20:30 UTC, shortly after [tcgcsv.com](https://tcgcsv.com) refreshes its copy of TCGplayer's data (~20:00 UTC). It builds static JSON files, commits them (which keeps a day-by-day price history in git), and deploys them to Cloudflare Pages. The app downloads only the files that changed, so no user needs an API key.
 
