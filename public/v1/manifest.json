@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-20T20:05:43+0000",
-  "generatedAt": "2026-12-20T23:48:32.346Z",
+  "sourceUpdatedAt": "2026-12-21T20:06:23+0000",
+  "generatedAt": "2026-12-22T02:19:49.504Z",
   "cardCount": 7779,
   "sets": [
     {
@@ -229,7 +229,7 @@
       "releaseDate": "2026-02-27T00:00:00",
       "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "03114720f98f"
+      "hash": "2c6b80641b28"
     },
     {
       "id": "24606",
@@ -274,7 +274,7 @@
       "releaseDate": "2026-01-23T00:00:00",
       "cardCount": 70,
       "file": "sets/24563.json",
-      "hash": "f5bc9d26dfb5"
+      "hash": "304a232c9b11"
     },
     {
       "id": "24564",
@@ -292,7 +292,7 @@
       "releaseDate": "2025-12-12T00:00:00",
       "cardCount": 117,
       "file": "sets/24329.json",
-      "hash": "f790f49277c5"
+      "hash": "47817848ba16"
     },
     {
       "id": "24548",
@@ -337,7 +337,7 @@
       "releaseDate": "2025-10-31T00:00:00",
       "cardCount": 121,
       "file": "sets/24261.json",
-      "hash": "b7fede244df8"
+      "hash": "dc963ddaf2b1"
     },
     {
       "id": "24262",
@@ -391,7 +391,7 @@
       "releaseDate": "2025-09-26T00:00:00",
       "cardCount": 109,
       "file": "sets/24254.json",
-      "hash": "497fb94657d8"
+      "hash": "6e3a739d5dc0"
     },
     {
       "id": "24454",
@@ -409,7 +409,7 @@
       "releaseDate": "2025-09-19T00:00:00",
       "cardCount": 55,
       "file": "sets/24434.json",
-      "hash": "e7c829deb9a8"
+      "hash": "88e1c2ed7a5f"
     },
     {
       "id": "24237",
@@ -445,7 +445,7 @@
       "releaseDate": "2025-08-22T00:00:00",
       "cardCount": 72,
       "file": "sets/24394.json",
-      "hash": "bd260538e834"
+      "hash": "f8f75011bc7b"
     },
     {
       "id": "24395",
@@ -472,7 +472,7 @@
       "releaseDate": "2025-07-18T00:00:00",
       "cardCount": 72,
       "file": "sets/24381.json",
-      "hash": "aac57797b862"
+      "hash": "2c0e2f0a2226"
     },
     {
       "id": "24064",
@@ -490,7 +490,7 @@
       "releaseDate": "2025-06-27T00:00:00",
       "cardCount": 129,
       "file": "sets/24020.json",
-      "hash": "faf6243c91a4"
+      "hash": "fc731076a3a3"
     },
     {
       "id": "24360",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "b62d4f04f37d",
-    "count": 7642
+    "hash": "d86fea694973",
+    "count": 7640
   }
 }
