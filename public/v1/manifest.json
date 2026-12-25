@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-23T20:06:05+0000",
-  "generatedAt": "2026-12-24T00:36:15.820Z",
-  "cardCount": 7779,
+  "sourceUpdatedAt": "2026-12-24T20:06:06+0000",
+  "generatedAt": "2026-12-25T00:28:02.409Z",
+  "cardCount": 7776,
   "sets": [
     {
       "id": "24849",
@@ -101,9 +101,9 @@
       "name": "UE23BT: Inuyasha",
       "abbreviation": "UE23BT",
       "releaseDate": "2026-08-14T00:00:00",
-      "cardCount": 131,
+      "cardCount": 132,
       "file": "sets/24687.json",
-      "hash": "620dcafaf91f"
+      "hash": "a677242af739"
     },
     {
       "id": "24816",
@@ -146,9 +146,9 @@
       "name": "UE20BT: That Time I Got Reincarnated as a Slime",
       "abbreviation": "UE20BT",
       "releaseDate": "2026-06-26T00:00:00",
-      "cardCount": 279,
+      "cardCount": 280,
       "file": "sets/24543.json",
-      "hash": "dca6d71ddd03"
+      "hash": "5edd6d45ea69"
     },
     {
       "id": "24735",
@@ -164,9 +164,9 @@
       "name": "UE19BT: SAKAMOTO DAYS",
       "abbreviation": "UE19BT",
       "releaseDate": "2026-05-29T00:00:00",
-      "cardCount": 122,
+      "cardCount": 121,
       "file": "sets/24544.json",
-      "hash": "482f47487ee8"
+      "hash": "4770e37d461e"
     },
     {
       "id": "24712",
@@ -308,9 +308,9 @@
       "name": "UE14BT: GODDESS OF VICTORY: NIKKE",
       "abbreviation": "UE14BT",
       "releaseDate": "2025-11-28T00:00:00",
-      "cardCount": 183,
+      "cardCount": 184,
       "file": "sets/24328.json",
-      "hash": "20115871d953"
+      "hash": "9f6a010b5daa"
     },
     {
       "id": "24534",
@@ -371,9 +371,9 @@
       "name": "UE11BT: Rurouni Kenshin",
       "abbreviation": "UE11BT",
       "releaseDate": "2025-09-26T00:00:00",
-      "cardCount": 146,
+      "cardCount": 145,
       "file": "sets/24255.json",
-      "hash": "c98c06f85a7b"
+      "hash": "8b6f013e779c"
     },
     {
       "id": "24256",
@@ -434,9 +434,9 @@
       "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2",
       "abbreviation": "UEX03BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 107,
+      "cardCount": 106,
       "file": "sets/24393.json",
-      "hash": "13c53136b791"
+      "hash": "e988bbc9f425"
     },
     {
       "id": "24394",
@@ -488,9 +488,9 @@
       "name": "UEX02BT: Jujutsu Kaisen Vol.2",
       "abbreviation": "UEX02BT",
       "releaseDate": "2025-06-27T00:00:00",
-      "cardCount": 129,
+      "cardCount": 128,
       "file": "sets/24020.json",
-      "hash": "a058b30e63ee"
+      "hash": "a0ff8000d47f"
     },
     {
       "id": "24360",
@@ -605,9 +605,9 @@
       "name": "UE05BT: Demon Slayer: Kimetsu no Yaiba",
       "abbreviation": "UE05BT",
       "releaseDate": "2025-01-24T00:00:00",
-      "cardCount": 163,
+      "cardCount": 162,
       "file": "sets/23790.json",
-      "hash": "af277ed873c5"
+      "hash": "397096dd3ae3"
     },
     {
       "id": "23994",
@@ -632,9 +632,9 @@
       "name": "UE04BT: CODE GEASS: Lelouch of the Rebellion",
       "abbreviation": "UE04BT",
       "releaseDate": "2024-12-13T00:00:00",
-      "cardCount": 150,
+      "cardCount": 149,
       "file": "sets/23757.json",
-      "hash": "49c5f36510f0"
+      "hash": "b793d5fb7e2e"
     },
     {
       "id": "23931",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "847eac8a8ee9",
-    "count": 7639
+    "hash": "84a0dfd980d7",
+    "count": 7636
   }
 }
