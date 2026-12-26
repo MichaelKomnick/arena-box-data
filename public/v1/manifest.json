@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-25T20:05:55+0000",
-  "generatedAt": "2026-12-26T00:22:43.455Z",
-  "cardCount": 7777,
+  "sourceUpdatedAt": "2026-12-26T20:05:26+0000",
+  "generatedAt": "2026-12-26T23:54:00.890Z",
+  "cardCount": 7778,
   "sets": [
     {
       "id": "24849",
@@ -524,9 +524,9 @@
       "name": "UEX01BT: BLEACH: Thousand-Year Blood War Vol.2",
       "abbreviation": "UEX01BT",
       "releaseDate": "2025-05-30T00:00:00",
-      "cardCount": 104,
+      "cardCount": 105,
       "file": "sets/24014.json",
-      "hash": "06748a36e790"
+      "hash": "8f642168c157"
     },
     {
       "id": "24322",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "df58925108ea",
-    "count": 7635
+    "hash": "ccedcc987ad1",
+    "count": 7644
   }
 }
