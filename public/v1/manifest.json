@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-26T20:05:26+0000",
-  "generatedAt": "2026-12-26T23:54:00.890Z",
+  "sourceUpdatedAt": "2026-12-27T20:05:31+0000",
+  "generatedAt": "2026-12-28T00:08:17.660Z",
   "cardCount": 7778,
   "sets": [
     {
@@ -209,9 +209,9 @@
       "name": "UE17BT: SOLO LEVELING",
       "abbreviation": "UE17BT",
       "releaseDate": "2026-03-20T00:00:00",
-      "cardCount": 129,
+      "cardCount": 128,
       "file": "sets/24511.json",
-      "hash": "c0caad6a737e"
+      "hash": "a82b1f62e22d"
     },
     {
       "id": "24624",
@@ -434,9 +434,9 @@
       "name": "UEX03BT: CODE GEASS: Lelouch of the Rebellion Vol.2",
       "abbreviation": "UEX03BT",
       "releaseDate": "2025-08-29T00:00:00",
-      "cardCount": 106,
+      "cardCount": 107,
       "file": "sets/24393.json",
-      "hash": "e988bbc9f425"
+      "hash": "13c53136b791"
     },
     {
       "id": "24394",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "ccedcc987ad1",
+    "hash": "1b79dd6e73bf",
     "count": 7644
   }
 }
