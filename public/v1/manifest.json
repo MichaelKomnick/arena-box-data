@@ -2,18 +2,18 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-28T20:05:28+0000",
-  "generatedAt": "2026-12-29T03:10:09.492Z",
-  "cardCount": 7779,
+  "sourceUpdatedAt": "2026-12-29T20:06:10+0000",
+  "generatedAt": "2026-12-30T01:28:18.166Z",
+  "cardCount": 7778,
   "sets": [
     {
       "id": "24849",
       "name": "UE25BT: My Hero Academia Special Booster",
       "abbreviation": "UE25BT",
       "releaseDate": "2026-12-11T00:00:00",
-      "cardCount": 310,
+      "cardCount": 309,
       "file": "sets/24849.json",
-      "hash": "f71a985dd278"
+      "hash": "b3fc52e4fe82"
     },
     {
       "id": "24974",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "e05ac3b8ded2",
-    "count": 7643
+    "hash": "17dc1cb04f94",
+    "count": 7640
   }
 }
