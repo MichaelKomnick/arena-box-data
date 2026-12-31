@@ -2,18 +2,18 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-29T20:06:10+0000",
-  "generatedAt": "2026-12-30T01:28:18.166Z",
-  "cardCount": 7778,
+  "sourceUpdatedAt": "2026-12-30T20:05:56+0000",
+  "generatedAt": "2026-12-31T01:15:09.998Z",
+  "cardCount": 7779,
   "sets": [
     {
       "id": "24849",
       "name": "UE25BT: My Hero Academia Special Booster",
       "abbreviation": "UE25BT",
       "releaseDate": "2026-12-11T00:00:00",
-      "cardCount": 309,
+      "cardCount": 310,
       "file": "sets/24849.json",
-      "hash": "b3fc52e4fe82"
+      "hash": "f71a985dd278"
     },
     {
       "id": "24974",
@@ -227,9 +227,9 @@
       "name": "UE16BT: KAGURABACHI",
       "abbreviation": "UE16BT",
       "releaseDate": "2026-02-27T00:00:00",
-      "cardCount": 130,
+      "cardCount": 131,
       "file": "sets/24510.json",
-      "hash": "450e68f3ee39"
+      "hash": "d9ee0220f408"
     },
     {
       "id": "24606",
@@ -632,9 +632,9 @@
       "name": "UE04BT: CODE GEASS: Lelouch of the Rebellion",
       "abbreviation": "UE04BT",
       "releaseDate": "2024-12-13T00:00:00",
-      "cardCount": 150,
+      "cardCount": 149,
       "file": "sets/23757.json",
-      "hash": "49c5f36510f0"
+      "hash": "b793d5fb7e2e"
     },
     {
       "id": "23931",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "17dc1cb04f94",
-    "count": 7640
+    "hash": "5d1c2e9e0b86",
+    "count": 7637
   }
 }
