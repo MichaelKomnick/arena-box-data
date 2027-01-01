@@ -2,9 +2,9 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-30T20:05:56+0000",
-  "generatedAt": "2026-12-31T01:15:09.998Z",
-  "cardCount": 7779,
+  "sourceUpdatedAt": "2026-12-31T20:06:16+0000",
+  "generatedAt": "2027-01-01T01:33:00.268Z",
+  "cardCount": 7780,
   "sets": [
     {
       "id": "24849",
@@ -632,9 +632,9 @@
       "name": "UE04BT: CODE GEASS: Lelouch of the Rebellion",
       "abbreviation": "UE04BT",
       "releaseDate": "2024-12-13T00:00:00",
-      "cardCount": 149,
+      "cardCount": 150,
       "file": "sets/23757.json",
-      "hash": "b793d5fb7e2e"
+      "hash": "49c5f36510f0"
     },
     {
       "id": "23931",
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "5d1c2e9e0b86",
-    "count": 7637
+    "hash": "e61488b184d3",
+    "count": 7639
   }
 }
