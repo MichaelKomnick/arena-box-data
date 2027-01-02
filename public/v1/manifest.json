@@ -2,8 +2,8 @@
   "format": 1,
   "game": "union-arena",
   "source": "tcgcsv.com (TCGplayer data)",
-  "sourceUpdatedAt": "2026-12-31T20:06:16+0000",
-  "generatedAt": "2027-01-01T01:33:00.268Z",
+  "sourceUpdatedAt": "2027-01-01T20:05:48+0000",
+  "generatedAt": "2027-01-02T01:26:47.193Z",
   "cardCount": 7780,
   "sets": [
     {
@@ -756,7 +756,7 @@
   ],
   "prices": {
     "file": "prices.json",
-    "hash": "e61488b184d3",
-    "count": 7639
+    "hash": "2ca34a8db376",
+    "count": 7640
   }
 }
